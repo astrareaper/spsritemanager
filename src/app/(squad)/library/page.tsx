@@ -8,6 +8,8 @@ import { SpriteDetail } from "@/components/sprite-detail";
 import { spriteLabel, type Sprite } from "@/lib/types";
 import { VARIANT_ORDER, variantStyle } from "@/lib/variants";
 import { FAMILIES, RARITY_ORDER, RARITY_STYLE, VARIANT_INFO } from "@/lib/library-data";
+import { DensityToggle } from "@/components/density-toggle";
+import { GRID_CLASSES, useDensity } from "@/lib/use-density";
 
 type View = "families" | "sprites" | "variants";
 type Owned = "all" | "mine" | "missing" | "nobody";
@@ -24,6 +26,7 @@ export default function LibraryPage() {
   const [owned, setOwned] = useState<Owned>("all");
   const [sort, setSort] = useState<Sort>("catalog");
   const [open, setOpen] = useState<Sprite | null>(null);
+  const [density, setDensity] = useDensity();
 
   const byFamily = useMemo(() => {
     const m = new Map<string, Sprite[]>();
@@ -276,26 +279,29 @@ export default function LibraryPage() {
       {/* All sprites view */}
       {view === "sprites" && (
         <section className="flex flex-col gap-3">
-          <p className="text-xs text-slate-400">{filteredSprites.length} sprites</p>
+          <div className="flex items-center justify-between">
+            <p className="text-xs text-slate-400">{filteredSprites.length} sprites</p>
+            <DensityToggle value={density} onChange={setDensity} />
+          </div>
           {filteredSprites.length === 0 && <Empty />}
-          <div className="grid grid-cols-3 gap-2 sm:grid-cols-5 lg:grid-cols-7">
+          <div className={GRID_CLASSES[density]}>
             {filteredSprites.map((s) => {
               const mine = ownersBySprite.get(s.id)?.has(me.id) ?? false;
               return (
                 <button
                   key={s.id}
                   onClick={() => setOpen(s)}
-                  className={`flex flex-col gap-1.5 rounded-2xl border p-2 text-left transition hover:border-white/30 ${
+                  className={`flex flex-col text-left transition hover:border-white/30 ${density === "compact" ? "gap-1 rounded-2xl border p-1.5" : "gap-1.5 rounded-2xl border p-2"} ${
                     mine ? "border-white/15 bg-night-800" : "border-white/5 bg-night-900/60"
                   }`}
                 >
                   <div className={mine ? "" : "opacity-60 grayscale-[60%]"}>
-                    <SpriteArt sprite={s} />
+                    <SpriteArt sprite={s} size={density === "compact" ? "card" : "md"} />
                   </div>
-                  <span className={`w-fit rounded px-1 py-px text-[9px] font-bold uppercase tracking-wider ${variantStyle(s.variant).chip}`}>
+                  <span className={`w-fit max-w-full truncate rounded px-1 py-px font-bold uppercase tracking-wider ${density === "compact" ? "text-[8px]" : "text-[9px]"} ${variantStyle(s.variant).chip}`}>
                     {s.variant}
                   </span>
-                  <span className="text-xs font-semibold leading-tight">{spriteLabel(s)}</span>
+                  <span className={`line-clamp-2 font-semibold leading-tight ${density === "compact" ? "text-[11px]" : "text-xs"}`}>{spriteLabel(s)}</span>
                 </button>
               );
             })}

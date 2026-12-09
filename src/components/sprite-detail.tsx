@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Sprite } from "@/lib/types";
 import { spriteLabel } from "@/lib/types";
 import { variantStyle } from "@/lib/variants";
@@ -22,7 +22,9 @@ export function SpriteDetail({
   onClose: () => void;
   onSelect: (s: Sprite) => void;
 }) {
-  const { me, members, ownersBySprite, toggle, pending } = useSquad();
+  const { me, members, ownersBySprite, toggle, pending, uploadImage } = useSquad();
+  const fileRef = useRef<HTMLInputElement>(null);
+  const [uploading, setUploading] = useState(false);
   const { seasonsOf, label } = useSeason();
   const closeRef = useRef<HTMLButtonElement>(null);
   const owners = ownersBySprite.get(sprite.id) ?? new Set<string>();
@@ -67,8 +69,30 @@ export function SpriteDetail({
         </div>
 
         <div className="mt-4 grid gap-5 sm:grid-cols-[220px_1fr]">
-          <div className="mx-auto w-48 sm:w-full">
+          <div className="mx-auto flex w-48 flex-col gap-2 sm:w-full">
             <SpriteArt sprite={sprite} />
+            <button
+              type="button"
+              onClick={() => fileRef.current?.click()}
+              disabled={uploading}
+              className="min-h-11 rounded-xl border border-white/10 px-3 text-sm text-slate-300 hover:border-white/30 hover:text-white disabled:opacity-60"
+            >
+              {uploading ? "Uploading…" : sprite.image_url ? "📷 Change picture" : "📷 Add picture"}
+            </button>
+            <input
+              ref={fileRef}
+              type="file"
+              accept="image/png,image/jpeg,image/webp,image/gif"
+              className="hidden"
+              onChange={async (e) => {
+                const file = e.target.files?.[0];
+                e.target.value = "";
+                if (!file) return;
+                setUploading(true);
+                await uploadImage(sprite.id, file);
+                setUploading(false);
+              }}
+            />
           </div>
           <div className="flex flex-col gap-4">
             <h2 className="font-display text-3xl leading-tight">{spriteLabel(sprite)}</h2>
@@ -113,7 +137,7 @@ export function SpriteDetail({
             <button
               onClick={() => toggle(sprite.id)}
               disabled={pending.has(sprite.id)}
-              className={`w-fit rounded-xl px-4 py-2 font-semibold transition ${
+              className={`min-h-11 w-fit rounded-xl px-4 py-2 font-semibold transition ${
                 mine ? "bg-white/10 text-white hover:bg-white/15" : "bg-zap text-night-950 hover:bg-zap-deep"
               }`}
             >

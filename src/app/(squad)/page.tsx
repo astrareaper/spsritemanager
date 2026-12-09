@@ -5,6 +5,8 @@ import { useSquad } from "@/components/squad-provider";
 import { ALL_SEASONS, useSeason } from "@/components/season-context";
 import { SpriteCard } from "@/components/sprite-card";
 import { ProgressBar } from "@/components/progress-bar";
+import { DensityToggle } from "@/components/density-toggle";
+import { GRID_CLASSES, useDensity } from "@/lib/use-density";
 import { isNew, spriteLabel, type Sprite } from "@/lib/types";
 import { VARIANT_ORDER, variantStyle } from "@/lib/variants";
 
@@ -33,6 +35,7 @@ export default function CollectionPage() {
   const [filter, setFilter] = useState<FilterId>("all");
   const [variants, setVariants] = useState<Set<string>>(new Set());
   const [query, setQuery] = useState("");
+  const [density, setDensity] = useDensity();
 
   const availableVariants = useMemo(() => {
     const present = new Set(visibleSprites.map((s) => s.variant));
@@ -95,31 +98,34 @@ export default function CollectionPage() {
 
   return (
     <div className="flex flex-col gap-6">
-      <section className="flex flex-col gap-3">
-        <div className="flex flex-wrap items-end justify-between gap-3">
+      <section className="flex flex-col gap-2.5 sm:gap-3">
+        <div className="flex flex-wrap items-end justify-between gap-2.5 sm:gap-3">
           <div>
-            <h1 className="font-display text-3xl">
+            <h1 className="font-display text-2xl sm:text-3xl">
               {selectedSeason ? selectedSeason.name : seasons.length ? "Every season" : "Collection"}
             </h1>
-            <p className="text-sm text-slate-400">Tap a sprite to register it. Tap again to undo.</p>
+            <p className="hidden text-sm text-slate-400 sm:block">Tap a sprite to register it. Tap again to undo.</p>
           </div>
-          <input
-            type="search"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search sprites…"
-            aria-label="Search sprites"
-            className="w-full rounded-xl border border-white/10 bg-night-900 px-4 py-2.5 text-sm outline-none placeholder:text-slate-500 focus:border-zap sm:w-64"
-          />
+          <div className="flex w-full gap-2 sm:w-auto">
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Search sprites…"
+              aria-label="Search sprites"
+              className="min-w-0 flex-1 rounded-xl border border-white/10 bg-night-900 px-4 py-2.5 text-sm outline-none placeholder:text-slate-500 focus:border-zap sm:w-64"
+            />
+            <DensityToggle value={density} onChange={setDensity} />
+          </div>
         </div>
 
-        <div className="flex flex-wrap gap-2" role="group" aria-label="Filter">
+        <div className="-mx-4 flex gap-2 overflow-x-auto px-4 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0" role="group" aria-label="Filter">
           {FILTERS.map((f) => (
             <button
               key={f.id}
               onClick={() => setFilter(f.id)}
               aria-pressed={filter === f.id}
-              className={`rounded-full px-3.5 py-1.5 text-sm font-semibold transition ${
+              className={`shrink-0 rounded-full px-3.5 py-1.5 text-sm font-semibold transition ${
                 filter === f.id ? "bg-zap text-night-950" : "bg-white/5 text-slate-300 hover:bg-white/10"
               }`}
             >
@@ -128,7 +134,7 @@ export default function CollectionPage() {
           ))}
         </div>
 
-        <div className="flex flex-wrap gap-1.5" role="group" aria-label="Variants">
+        <div className="-mx-4 flex gap-1.5 overflow-x-auto px-4 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0" role="group" aria-label="Variants">
           {availableVariants.map((v) => {
             const on = variants.has(v);
             return (
@@ -136,7 +142,7 @@ export default function CollectionPage() {
                 key={v}
                 onClick={() => toggleVariant(v)}
                 aria-pressed={on}
-                className={`rounded-md px-2 py-1 text-[11px] font-bold uppercase tracking-wider transition ${
+                className={`shrink-0 rounded-md px-2 py-1.5 text-[11px] font-bold uppercase tracking-wider transition ${
                   on ? variantStyle(v).chip : "bg-white/5 text-slate-400 hover:text-slate-200"
                 }`}
               >
@@ -145,7 +151,7 @@ export default function CollectionPage() {
             );
           })}
           {variants.size > 0 && (
-            <button onClick={() => setVariants(new Set())} className="px-2 py-1 text-[11px] text-slate-400 underline">
+            <button onClick={() => setVariants(new Set())} className="shrink-0 px-2 py-1 text-[11px] text-slate-400 underline">
               clear
             </button>
           )}
@@ -163,7 +169,7 @@ export default function CollectionPage() {
         if (shown.length === 0) return null;
         const seasonHave = sec.sprites.filter((s) => ownersBySprite.get(s.id)?.has(me.id)).length;
         return (
-          <div key={sec.id} className="flex flex-col gap-6">
+          <div key={sec.id} className={`flex flex-col ${density === "compact" ? "gap-4" : "gap-6"}`}>
             {sec.title && (
               <div className="mt-4 flex items-center gap-3 rounded-xl border border-white/10 bg-night-900/80 px-4 py-2">
                 <h2 className="font-display text-2xl text-zap">{sec.title}</h2>
@@ -176,28 +182,50 @@ export default function CollectionPage() {
                 </div>
               </div>
             )}
-            {byFamily(shown).map(([family, list]) => {
-              const t = familyTotals.get(family)!;
-              const complete = t.have === t.total;
-              return (
-                <section key={`${sec.id}-${family}`} className="flex flex-col gap-3">
-                  <div className="flex items-center gap-3">
-                    <h3 className="font-display text-xl">{family}</h3>
-                    <span className={`text-xs tabular-nums ${complete ? "font-bold text-zap" : "text-slate-400"}`}>
-                      {complete ? "★ Complete" : `${t.have}/${t.total}`}
-                    </span>
-                    <div className="w-24">
-                      <ProgressBar value={t.have} max={t.total} height={5} color={me.color} />
+            <div
+              className={
+                density === "compact"
+                  ? "flex flex-wrap gap-x-5 gap-y-4 [--cw:calc((100vw-2rem-1.5rem)/4)] sm:[--cw:6.5rem]"
+                  : "flex flex-col gap-6"
+              }
+            >
+              {byFamily(shown).map(([family, list]) => {
+                const t = familyTotals.get(family)!;
+                const complete = t.have === t.total;
+                const compact = density === "compact";
+                return (
+                  <section key={`${sec.id}-${family}`} className={`flex max-w-full flex-col ${compact ? "gap-1.5" : "gap-3"}`}>
+                    <div className="flex items-center gap-2">
+                      <h3 className={`font-display ${compact ? "text-base" : "text-xl"}`}>{family}</h3>
+                      <span className={`text-xs tabular-nums ${complete ? "font-bold text-zap" : "text-slate-400"}`}>
+                        {complete ? "★" : `${t.have}/${t.total}`}
+                        {complete && !compact ? " Complete" : ""}
+                      </span>
+                      {!compact && (
+                        <div className="w-24">
+                          <ProgressBar value={t.have} max={t.total} height={5} color={me.color} />
+                        </div>
+                      )}
                     </div>
-                  </div>
-                  <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5">
-                    {list.map((s) => (
-                      <SpriteCard key={`${sec.id}-${s.id}`} sprite={s} />
-                    ))}
-                  </div>
-                </section>
-              );
-            })}
+                    {compact ? (
+                      <div className="flex flex-wrap gap-2">
+                        {list.map((s) => (
+                          <div key={`${sec.id}-${s.id}`} className="w-[var(--cw)]">
+                            <SpriteCard sprite={s} density="compact" />
+                          </div>
+                        ))}
+                      </div>
+                    ) : (
+                      <div className={GRID_CLASSES.large}>
+                        {list.map((s) => (
+                          <SpriteCard key={`${sec.id}-${s.id}`} sprite={s} density="large" />
+                        ))}
+                      </div>
+                    )}
+                  </section>
+                );
+              })}
+            </div>
           </div>
         );
       })}

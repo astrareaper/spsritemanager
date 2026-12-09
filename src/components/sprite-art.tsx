@@ -3,9 +3,10 @@ import type { Sprite } from "@/lib/types";
 import { variantStyle } from "@/lib/variants";
 
 /** The sprite picture, or a styled placeholder if there's no image yet. */
-export function SpriteArt({ sprite, size = "md" }: { sprite: Sprite; size?: "sm" | "md" }) {
+export function SpriteArt({ sprite, size = "md" }: { sprite: Sprite; size?: "sm" | "md" | "card" }) {
   const v = variantStyle(sprite.variant);
-  const box = size === "sm" ? "h-12 w-12 rounded-xl" : "aspect-square w-full rounded-2xl";
+  const box =
+    size === "sm" ? "h-12 w-12 rounded-xl" : size === "card" ? "aspect-square w-full rounded-xl" : "aspect-square w-full rounded-2xl";
 
   return (
     <div className={`relative overflow-hidden bg-gradient-to-br ${v.glow} to-night-800 ${box}`}>
@@ -20,7 +21,7 @@ export function SpriteArt({ sprite, size = "md" }: { sprite: Sprite; size?: "sm"
         <span
           aria-hidden
           className={`absolute inset-0 flex items-center justify-center font-display text-white/80 ${
-            size === "sm" ? "text-xl" : "text-5xl"
+            size === "sm" ? "text-xl" : size === "card" ? "text-2xl" : "text-5xl"
           }`}
         >
           {sprite.base_name.slice(0, 1)}
