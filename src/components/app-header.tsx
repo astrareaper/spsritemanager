@@ -10,9 +10,10 @@ import { SeasonSwitcher } from "./season-switcher";
 import { useSeason } from "./season-context";
 
 const TABS = [
-  { href: "/", label: "Collection" },
-  { href: "/trades", label: "Trades" },
-  { href: "/squad", label: "Squad" },
+  { href: "/", label: "Collection", short: "Sprites" },
+  { href: "/trades", label: "Trades", short: "Trades" },
+  { href: "/squad", label: "Squad", short: "Squad" },
+  { href: "/achievements", label: "Achievements", short: "Medals" },
 ] as const;
 
 export function AppHeader() {
@@ -37,11 +38,12 @@ export function AppHeader() {
                 key={t.href}
                 href={t.href}
                 aria-current={active ? "page" : undefined}
-                className={`flex-1 rounded-lg px-3 py-1.5 text-center text-sm font-semibold transition sm:flex-none ${
+                className={`flex-1 rounded-lg px-2 py-1.5 text-center text-sm font-semibold transition sm:flex-none sm:px-3 ${
                   active ? "bg-zap text-night-950" : "text-slate-300 hover:bg-white/10 hover:text-white"
                 }`}
               >
-                {t.label}
+                <span className="sm:hidden">{t.short}</span>
+                <span className="hidden sm:inline">{t.label}</span>
               </Link>
             );
           })}

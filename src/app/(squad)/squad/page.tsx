@@ -3,6 +3,9 @@
 import { useMemo } from "react";
 import { useSquad } from "@/components/squad-provider";
 import { useSeason } from "@/components/season-context";
+import { useAchievements } from "@/components/achievements-provider";
+import { Medal, MedalCounts } from "@/components/medal";
+import Link from "next/link";
 import { Avatar } from "@/components/avatar";
 import { ProgressBar } from "@/components/progress-bar";
 import { SpriteArt } from "@/components/sprite-art";
@@ -19,6 +22,7 @@ function timeAgo(iso: string): string {
 export default function SquadPage() {
   const { me, members, sprites: allSprites, spritesByUser, ownersBySprite, ownership } = useSquad();
   const { visibleSprites: sprites, selectedSeason, seasons, spritesIn, select } = useSeason();
+  const { medals } = useAchievements();
   const total = sprites.length;
   const countIn = (userId: string, list: { id: number }[]) => {
     const owned = spritesByUser.get(userId);
@@ -104,6 +108,14 @@ export default function SquadPage() {
                     </span>
                   </div>
                   <ProgressBar value={count} max={total} color={m.color} />
+                  <Link href="/achievements" className="flex flex-wrap items-center gap-2" title="See achievements">
+                    <div className="flex gap-1">
+                      {(medals.get(m.id)?.badges ?? []).slice(0, 6).map((b) => (
+                        <Medal key={b.achievement.id} icon={b.achievement.icon} tier={b.achievement.tier} size={24} title={b.achievement.title} />
+                      ))}
+                    </div>
+                    {medals.get(m.id) && <MedalCounts counts={medals.get(m.id)!.counts} compact />}
+                  </Link>
                 </div>
               </li>
             );

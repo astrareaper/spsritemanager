@@ -10,6 +10,8 @@ Track our Fortnite sprite collection: who has what, what's missing, and what to 
 - **Collection:** tap a sprite to register it and tap again to undo. Each card shows which squad members own it. You can filter by Missing / Have / Squad can give / New, search, and filter by variant.
 - **Trades:** what each teammate can pass you, what you can give them, and the hunt list of sprites nobody has yet.
 - **Squad:** coverage stats, a leaderboard, recent registrations, and the sprites only one of you owns.
+- **Seasons:** switch between seasons or view the full story across all of them.
+- **Achievements:** medals for milestones, completed sets, firsts, leadership streaks, squad goals, weekly challenges and secrets, with a Bronze/Silver/Gold/Platinum/Legend medal table. They're applied retroactively to the spreadsheet history and saved permanently.
 - **Live:** when a teammate registers a sprite, everyone's screen updates.
 
 ## Database setup (Supabase SQL Editor, in order)
@@ -18,8 +20,18 @@ Track our Fortnite sprite collection: who has what, what's missing, and what to 
 2. `supabase/01_seed_sprites.sql`: the 38 sprites from the old spreadsheet, with English in-game names and spreadsheet ownership. ⚠️ It wipes sprites and ownership, so only run it before anyone uses the app.
 3. `supabase/02_claim_profiles.sql`: the claim system. Afterwards, turn on **Authentication → Hooks → Before User Created → Postgres → `public.hook_before_user_created`**.
 4. `supabase/03_realtime.sql`: live updates (optional).
+5. `supabase/04_sprite_images.sql`: picture uploads.
+6. `supabase/05_seasons.sql`: seasons and season lineups (run before the catalog sync loads past seasons).
+7. `supabase/06_achievements.sql`: saves medals permanently. Without it, medals still show but aren't saved.
 
 `scripts/sheet_to_sql.py` turns a CSV export of the old spreadsheet into `01_seed_sprites.sql`.
+
+## Achievements
+
+Defined in `src/lib/achievements.ts`. They're computed in the app from ownership history, and new awards are saved
+through the `record_achievements` function, which is append-only and won't overwrite a "first to…" medal someone
+already holds. To add an achievement, add it to `evaluate()`. It applies retroactively the next time anyone opens the app.
+Ideas that need new tracking (trades, picture uploads, wishlists, mastery) are listed in `PLANNED`.
 
 ## Deploy (Vercel)
 
