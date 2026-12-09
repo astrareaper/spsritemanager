@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Luckiest Guy", "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+
+  --color-night-950: #070814;
+  --color-night-900: #0d1024;
+  --color-night-800: #151a36;
+  --color-night-700: #1f2650;
+  --color-night-600: #2c3570;
+  --color-zap: #ffe14d;
+  --color-zap-deep: #f5b700;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 10% -10%, #2a1f6b55, transparent 60%),
+    radial-gradient(900px 500px at 110% 10%, #0f5c8a44, transparent 60%),
+    var(--color-night-950);
+  background-attachment: fixed;
+  min-height: 100dvh;
+}
+
+.font-display {
+  letter-spacing: 0.02em;
+}
+
+/* Holofoil shimmer for the Holofoil variant chip/card edge */
+@keyframes holo {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+.holo {
+  background: linear-gradient(110deg, #7ef9ff, #c48bff, #ff9ad5, #fff59d, #7ef9ff);
+  background-size: 200% 100%;
+  animation: holo 4s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .holo { animation: none; }
+}
