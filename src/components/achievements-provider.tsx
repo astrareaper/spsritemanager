@@ -21,6 +21,19 @@ type StoredAward = {
   legacy: boolean;
 };
 
+export type GroupInfo = {
+  group: string;
+  tiers: Achievement[];
+  category: Achievement["category"];
+  /** user id -> awards in this group */
+  byUser: Map<string, { achievement: Achievement; award: Award }[]>;
+};
+
+/** URL for an achievement's detail page. */
+export const achievementHref = (group: string) => `/achievements/${encodeURIComponent(group)}`;
+/** URL for a player's achievements page. */
+export const playerHref = (userId: string) => `/achievements/player/${userId}`;
+
 export type MemberMedals = {
   points: number;
   counts: Record<Tier, number>;
@@ -33,6 +46,8 @@ type AchievementsState = EngineOutput & {
   /** Saved awards plus newly computed ones not saved yet. */
   earned: Award[];
   medals: Map<string, MemberMedals>;
+  /** Visible achievements grouped into ladders, with who earned what. */
+  groups: GroupInfo[];
   /** Whether awards are being saved (06_achievements.sql has been run). */
   persistent: boolean;
 };
@@ -221,7 +236,22 @@ export function AchievementsProvider({ children }: { children: ReactNode }) {
       medals.set(m.id, { points, counts, badges });
     }
 
-    return { ...output, byId, earned, medals, persistent };
+    const groupMap = new Map<string, GroupInfo>();
+    for (const a of output.achievements) {
+      if (a.hidden) continue;
+      if (!groupMap.has(a.group)) groupMap.set(a.group, { group: a.group, tiers: [], category: a.category, byUser: new Map() });
+      groupMap.get(a.group)!.tiers.push(a);
+    }
+    for (const g of groupMap.values()) g.tiers.sort((x, y) => TIER_ORDER.indexOf(x.tier) - TIER_ORDER.indexOf(y.tier));
+    for (const w of earned) {
+      const a = byId.get(w.achievementId);
+      if (!a || a.hidden) continue;
+      const g = groupMap.get(a.group)!;
+      if (!g.byUser.has(w.userId)) g.byUser.set(w.userId, []);
+      g.byUser.get(w.userId)!.push({ achievement: a, award: w });
+    }
+
+    return { ...output, byId, earned, medals, groups: [...groupMap.values()], persistent };
   }, [stored, output, pending, persistent, byId, members]);
 
   return (

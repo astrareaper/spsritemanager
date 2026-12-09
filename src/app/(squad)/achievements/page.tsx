@@ -2,11 +2,13 @@
 
 import { useMemo, useState } from "react";
 import { useSquad, type Member } from "@/components/squad-provider";
-import { useAchievements } from "@/components/achievements-provider";
+import { useAchievements, playerHref, achievementHref, type GroupInfo } from "@/components/achievements-provider";
+import { AchievementCard } from "@/components/achievement-card";
+import Link from "next/link";
 import { Avatar } from "@/components/avatar";
-import { Medal, MedalCounts, TIER_STYLE } from "@/components/medal";
+import { Medal, MedalCounts } from "@/components/medal";
 import { ProgressBar } from "@/components/progress-bar";
-import { PLANNED, TIER_ORDER, type Achievement, type Award, type Category } from "@/lib/achievements";
+import { PLANNED, type Award, type Category } from "@/lib/achievements";
 
 const CATEGORIES: { id: Category; label: string; blurb: string }[] = [
   { id: "seasons", label: "Seasons", blurb: "Finish a season, and be first to do it." },
@@ -30,36 +32,10 @@ function timeLeft(end: Date) {
   return d > 0 ? `${d}d ${h}h left` : `${h}h left`;
 }
 
-type GroupInfo = {
-  group: string;
-  tiers: Achievement[];
-  category: Category;
-  /** user id -> awards in this group */
-  byUser: Map<string, { achievement: Achievement; award: Award }[]>;
-};
-
 export default function AchievementsPage() {
   const { me, members } = useSquad();
-  const { achievements, earned, byId, progress, medals, week, persistent } = useAchievements();
+  const { groups, progress, medals, week, persistent } = useAchievements();
   const [category, setCategory] = useState<Category | "all">("all");
-
-  const groups = useMemo(() => {
-    const map = new Map<string, GroupInfo>();
-    for (const a of achievements) {
-      if (a.hidden) continue;
-      if (!map.has(a.group)) map.set(a.group, { group: a.group, tiers: [], category: a.category, byUser: new Map() });
-      map.get(a.group)!.tiers.push(a);
-    }
-    for (const g of map.values()) g.tiers.sort((x, y) => TIER_ORDER.indexOf(x.tier) - TIER_ORDER.indexOf(y.tier));
-    for (const w of earned) {
-      const a = byId.get(w.achievementId);
-      if (!a || a.hidden) continue;
-      const g = map.get(a.group)!;
-      if (!g.byUser.has(w.userId)) g.byUser.set(w.userId, []);
-      g.byUser.get(w.userId)!.push({ achievement: a, award: w });
-    }
-    return [...map.values()];
-  }, [achievements, earned, byId]);
 
   const nonWeekly = groups.filter((g) => g.category !== "weekly");
   const myUnlocked = nonWeekly.filter((g) => g.byUser.has(me.id)).length;
@@ -143,9 +119,10 @@ export default function AchievementsPage() {
           {table.map((m, i) => {
             const md = medals.get(m.id)!;
             return (
-              <li
-                key={m.id}
-                className={`flex flex-wrap items-center gap-3 rounded-2xl border p-3 ${
+              <li key={m.id}>
+                <Link
+                href={playerHref(m.id)}
+                className={`flex flex-wrap items-center gap-3 rounded-2xl border p-3 transition hover:border-white/30 ${
                   m.id === me.id ? "border-zap/40 bg-night-800" : "border-white/10 bg-night-900/70"
                 }`}
               >
@@ -161,6 +138,8 @@ export default function AchievementsPage() {
                   ))}
                 </div>
                 <span className="w-16 text-right font-display text-2xl tabular-nums text-zap">{md.points}</span>
+                <span aria-hidden className="text-slate-500">›</span>
+                </Link>
               </li>
             );
           })}
@@ -181,7 +160,7 @@ export default function AchievementsPage() {
             const p = progress.get(g.group)?.get(me.id);
             const mineDone = doneThisWeek.some((m) => m.id === me.id);
             return (
-              <div key={g.group} className="flex flex-col gap-3 rounded-2xl border border-white/10 bg-night-800/60 p-4">
+              <Link key={g.group} href={achievementHref(g.group)} className="flex flex-col gap-3 rounded-2xl border border-white/10 bg-night-800/60 p-4 transition hover:border-white/30">
                 <div className="flex items-center gap-3">
                   <Medal icon={a.icon} tier={a.tier} size={44} locked={!mineDone} />
                   <div className="min-w-0">
@@ -209,7 +188,7 @@ export default function AchievementsPage() {
                   </div>
                 </div>
                 <WinCounts g={g} members={members} />
-              </div>
+              </Link>
             );
           })}
         </div>
@@ -224,7 +203,7 @@ export default function AchievementsPage() {
           </div>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {upNext.map(({ g, next, p }) => (
-              <div key={g.group} className="flex items-center gap-3 rounded-2xl border border-white/10 bg-night-900/70 p-3">
+              <Link key={g.group} href={achievementHref(g.group)} className="flex items-center gap-3 rounded-2xl border border-white/10 bg-night-900/70 p-3 transition hover:border-white/30">
                 <Medal icon={next!.icon} tier={next!.tier} size={44} locked />
                 <div className="min-w-0 flex-1">
                   <p className="truncate font-semibold">{next!.title}</p>
@@ -236,7 +215,7 @@ export default function AchievementsPage() {
                     </span>
                   </div>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </section>
@@ -270,7 +249,7 @@ export default function AchievementsPage() {
               </div>
               <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
                 {list.map((g) => (
-                  <GroupCard key={g.group} g={g} me={me} members={members} progress={progress.get(g.group)?.get(me.id)} />
+                  <AchievementCard key={g.group} g={g} viewer={me} members={members} progress={progress.get(g.group)?.get(me.id)} />
                 ))}
               </div>
             </div>
@@ -317,89 +296,5 @@ function WinCounts({ g, members }: { g: GroupInfo; members: Member[] }) {
         </span>
       ))}
     </p>
-  );
-}
-
-function GroupCard({
-  g,
-  me,
-  members,
-  progress,
-}: {
-  g: GroupInfo;
-  me: Member;
-  members: Member[];
-  progress?: { value: number; target: number };
-}) {
-  const mine = g.byUser.get(me.id) ?? [];
-  const myIds = new Set(mine.map((x) => x.achievement.id));
-  const best = [...mine].sort((a, b) => TIER_ORDER.indexOf(b.achievement.tier) - TIER_ORDER.indexOf(a.achievement.tier))[0];
-  const next = g.tiers.find((t) => !myIds.has(t.id));
-  const shownTier = best?.achievement ?? g.tiers[0];
-  const anyone = g.byUser.size > 0;
-  const secretLocked = shownTier.secret && !anyone;
-  const exclusive = g.tiers.some((t) => t.exclusive);
-
-  return (
-    <div
-      className={`flex flex-col gap-3 rounded-2xl border p-4 ${
-        best ? "border-white/15 bg-night-800" : "border-white/5 bg-night-900/60"
-      }`}
-    >
-      <div className="flex items-start gap-3">
-        <Medal icon={secretLocked ? "❔" : shownTier.icon} tier={shownTier.tier} size={52} locked={!best} />
-        <div className="min-w-0 flex-1">
-          <p className="font-semibold leading-tight">{secretLocked ? "???" : shownTier.title}</p>
-          <p className="mt-0.5 text-xs text-slate-400">
-            {secretLocked ? "A secret achievement." : (next ?? shownTier).description}
-          </p>
-          {best && <p className={`mt-1 text-[11px] font-semibold ${TIER_STYLE[best.achievement.tier].text}`}>
-            {TIER_STYLE[best.achievement.tier].label} · {when(best.award)}
-          </p>}
-        </div>
-      </div>
-
-      {g.tiers.length > 1 && (
-        <div className="flex items-center gap-1.5" aria-label="Tiers">
-          {g.tiers.map((t) => (
-            <span
-              key={t.id}
-              title={`${TIER_STYLE[t.tier].label}: ${t.title}`}
-              className="h-2 flex-1 rounded-full"
-              style={{ background: myIds.has(t.id) ? TIER_STYLE[t.tier].ring : "rgba(255,255,255,0.08)" }}
-            />
-          ))}
-        </div>
-      )}
-
-      {next && progress && progress.target > 1 && !secretLocked && (
-        <div className="flex items-center gap-2">
-          <ProgressBar value={progress.value} max={progress.target} color={me.color} height={5} />
-          <span className="shrink-0 text-[11px] tabular-nums text-slate-400">
-            {progress.value}/{progress.target}
-          </span>
-        </div>
-      )}
-
-      <div className="flex items-center justify-between gap-2 border-t border-white/5 pt-2">
-        <span className="text-[11px] text-slate-500">{exclusive ? (anyone ? "Claimed by" : "Up for grabs") : "Earned by"}</span>
-        <div className="flex gap-1">
-          {members.map((m) => {
-            const list = g.byUser.get(m.id);
-            const top = list?.sort((a, b) => TIER_ORDER.indexOf(b.achievement.tier) - TIER_ORDER.indexOf(a.achievement.tier))[0];
-            return (
-              <span
-                key={m.id}
-                className="rounded-full p-[2px]"
-                style={{ background: top ? TIER_STYLE[top.achievement.tier].ring : "transparent" }}
-                title={top ? `${m.display_name}: ${top.achievement.title} (${when(top.award)})` : `${m.display_name}: not yet`}
-              >
-                <Avatar name={m.display_name} url={m.avatar_url} color={m.color} size={22} dim={!top} />
-              </span>
-            );
-          })}
-        </div>
-      </div>
-    </div>
   );
 }

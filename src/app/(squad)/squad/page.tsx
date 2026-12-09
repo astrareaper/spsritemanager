@@ -3,7 +3,7 @@
 import { useMemo } from "react";
 import { useSquad } from "@/components/squad-provider";
 import { useSeason } from "@/components/season-context";
-import { useAchievements } from "@/components/achievements-provider";
+import { useAchievements, playerHref } from "@/components/achievements-provider";
 import { Medal, MedalCounts } from "@/components/medal";
 import Link from "next/link";
 import { Avatar } from "@/components/avatar";
@@ -108,7 +108,7 @@ export default function SquadPage() {
                     </span>
                   </div>
                   <ProgressBar value={count} max={total} color={m.color} />
-                  <Link href="/achievements" className="flex flex-wrap items-center gap-2" title="See achievements">
+                  <Link href={playerHref(m.id)} className="flex flex-wrap items-center gap-2" title={`See ${m.display_name}'s achievements`}>
                     <div className="flex gap-1">
                       {(medals.get(m.id)?.badges ?? []).slice(0, 6).map((b) => (
                         <Medal key={b.achievement.id} icon={b.achievement.icon} tier={b.achievement.tier} size={24} title={b.achievement.title} />
