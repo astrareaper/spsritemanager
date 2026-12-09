@@ -13,6 +13,7 @@ import {
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useRouter } from "next/navigation";
 import { getSupabase } from "@/lib/supabase/client";
+import { SUPABASE_KEY, SUPABASE_URL } from "@/lib/supabase/env";
 import type { Ownership, Profile, Slot, Sprite } from "@/lib/types";
 import { ClaimScreen } from "./claim-screen";
 import { FullScreenMessage } from "./full-screen-message";
@@ -87,6 +88,17 @@ export function SquadProvider({ children }: { children: ReactNode }) {
   const router = useRouter();
 
   const load = useCallback(async () => {
+    if (!SUPABASE_URL || !SUPABASE_KEY) {
+      const missing = [
+        !SUPABASE_URL && "NEXT_PUBLIC_SUPABASE_URL",
+        !SUPABASE_KEY && "NEXT_PUBLIC_SUPABASE_ANON_KEY (or NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY)",
+      ].filter(Boolean);
+      setState({
+        status: "error",
+        message: `This build is missing: ${missing.join(" and ")}. Add it in Vercel → Settings → Environment Variables (type Config, Production checked), then redeploy.`,
+      });
+      return;
+    }
     try {
       const sb = (supabaseRef.current ??= getSupabase());
       const {
