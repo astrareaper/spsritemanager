@@ -6,6 +6,8 @@ import { useSquad } from "./squad-provider";
 import { Avatar } from "./avatar";
 import { SignOutButton } from "./sign-out-button";
 import { ProgressBar } from "./progress-bar";
+import { SeasonSwitcher } from "./season-switcher";
+import { useSeason } from "./season-context";
 
 const TABS = [
   { href: "/", label: "Collection" },
@@ -15,8 +17,10 @@ const TABS = [
 
 export function AppHeader() {
   const pathname = usePathname();
-  const { me, sprites, spritesByUser } = useSquad();
-  const mine = spritesByUser.get(me.id)?.size ?? 0;
+  const { me, spritesByUser } = useSquad();
+  const { visibleSprites, selectedSeason } = useSeason();
+  const owned = spritesByUser.get(me.id);
+  const mine = visibleSprites.filter((s) => owned?.has(s.id)).length;
 
   return (
     <header className="sticky top-0 z-20 border-b border-white/10 bg-night-950/85 backdrop-blur">
@@ -46,16 +50,19 @@ export function AppHeader() {
         <div className="ml-auto flex items-center gap-3">
           <div className="hidden w-36 sm:block">
             <div className="mb-1 flex justify-between text-xs text-slate-400">
-              <span>You</span>
+              <span className="truncate">You · {selectedSeason?.short ?? "All"}</span>
               <span className="tabular-nums">
-                {mine}/{sprites.length}
+                {mine}/{visibleSprites.length}
               </span>
             </div>
-            <ProgressBar value={mine} max={sprites.length} color={me.color} />
+            <ProgressBar value={mine} max={visibleSprites.length} color={me.color} />
           </div>
           <Avatar name={me.display_name} url={me.avatar_url} color={me.color} size={34} />
           <SignOutButton />
         </div>
+      </div>
+      <div className="mx-auto max-w-6xl px-4 pb-3 sm:px-6">
+        <SeasonSwitcher />
       </div>
     </header>
   );

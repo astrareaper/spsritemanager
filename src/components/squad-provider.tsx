@@ -14,7 +14,7 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { useRouter } from "next/navigation";
 import { getSupabase } from "@/lib/supabase/client";
 import { SUPABASE_KEY, SUPABASE_URL } from "@/lib/supabase/env";
-import type { Ownership, Profile, Slot, Sprite } from "@/lib/types";
+import type { Ownership, Profile, Season, Slot, Sprite, SpriteSeason } from "@/lib/types";
 import { ClaimScreen } from "./claim-screen";
 import { FullScreenMessage } from "./full-screen-message";
 
@@ -31,6 +31,9 @@ type SquadState = {
   me: Member;
   members: Member[];
   sprites: Sprite[];
+  /** Seasons, newest first. Empty if the seasons tables aren't set up yet. */
+  seasons: Season[];
+  spriteSeasons: SpriteSeason[];
   ownership: OwnershipRow[];
   /** sprite id -> set of user ids that own it */
   ownersBySprite: Map<number, Set<string>>;
@@ -79,6 +82,8 @@ type Loaded =
       slots: Slot[];
       profiles: Profile[];
       sprites: Sprite[];
+      seasons: Season[];
+      spriteSeasons: SpriteSeason[];
       ownership: OwnershipRow[];
     };
 
@@ -122,7 +127,17 @@ export function SquadProvider({ children }: { children: ReactNode }) {
         return;
       }
 
-      const [profiles, sprites, ownership] = await Promise.all([
+      // Seasons are optional: if 05_seasons.sql hasn't been run yet, the app just shows everything.
+      const seasonsQuery = Promise.all([
+        sb.from("seasons").select("id, name, short, sort, is_current").order("sort", { ascending: false }),
+        fetchAll<SpriteSeason>((a, b) =>
+          sb.from("sprite_seasons").select("sprite_id, season_id, position").range(a, b),
+        ),
+      ])
+        .then(([{ data, error }, lineup]) => (error ? { seasons: [], lineup: [] } : { seasons: data ?? [], lineup }))
+        .catch(() => ({ seasons: [] as Season[], lineup: [] as SpriteSeason[] }));
+
+      const [profiles, sprites, ownership, seasonData] = await Promise.all([
         fetchAll<Profile>((a, b) =>
           sb.from("profiles").select("id, display_name, avatar_url, player_name").range(a, b),
         ),
@@ -130,9 +145,19 @@ export function SquadProvider({ children }: { children: ReactNode }) {
         fetchAll<OwnershipRow>((a, b) =>
           sb.from("ownership").select("user_id, sprite_id, acquired_at").range(a, b),
         ),
+        seasonsQuery,
       ]);
 
-      setState({ status: "ready", meId: user.id, slots, profiles, sprites, ownership });
+      setState({
+        status: "ready",
+        meId: user.id,
+        slots,
+        profiles,
+        sprites,
+        seasons: seasonData.seasons,
+        spriteSeasons: seasonData.lineup,
+        ownership,
+      });
     } catch (e) {
       setState({ status: "error", message: e instanceof Error ? e.message : String(e) });
     }
@@ -187,6 +212,14 @@ export function SquadProvider({ children }: { children: ReactNode }) {
           if (prev.status !== "ready") return prev;
           const s = payload.new as Sprite;
           return { ...prev, sprites: prev.sprites.map((x) => (x.id === s.id ? { ...x, ...s } : x)) };
+        });
+      })
+      .on("postgres_changes", { event: "INSERT", schema: "public", table: "sprite_seasons" }, (payload) => {
+        setState((prev) => {
+          if (prev.status !== "ready") return prev;
+          const row = payload.new as SpriteSeason;
+          if (prev.spriteSeasons.some((x) => x.sprite_id === row.sprite_id && x.season_id === row.season_id)) return prev;
+          return { ...prev, spriteSeasons: [...prev.spriteSeasons, row] };
         });
       })
       .on("postgres_changes", { event: "INSERT", schema: "public", table: "sprites" }, (payload) => {
@@ -324,6 +357,8 @@ export function SquadProvider({ children }: { children: ReactNode }) {
       me,
       members,
       sprites: state.sprites,
+      seasons: state.seasons,
+      spriteSeasons: state.spriteSeasons,
       ownership: state.ownership,
       ownersBySprite,
       spritesByUser,

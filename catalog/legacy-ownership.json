@@ -1,0 +1,4890 @@
+[
+ {
+  "player": "Ale",
+  "sprite": "8-Bit Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Adventure Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Air Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Aura Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Barry O’Fish Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Batman Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Birthday Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Blinky Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Boss Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter 8-Bit Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Adventure Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Birthday Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Blinky Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Bush Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Crash Bandicoot Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Crown Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Dumpster Dive Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Honey Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Jackrabbit Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Jonesy Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Killswitch Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Klombo Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Morgana Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter One Wish Willow Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Onigiri Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Overshield Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Pond Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Shadow Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Sonic Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Spooky Dash Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Storm Scout Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Tails Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter The Deer Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter Vampire Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bounty Hunter X-Ray Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Burnt Peanut"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Bush Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master 8-Bit Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Adventure Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Birthday Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Blinky Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Bush Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Crash Bandicoot Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Crown Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Dumpster Dive Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Honey Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Jackrabbit Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Jonesy Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Killswitch Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Klombo Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Morgana Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master One Wish Willow Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Onigiri Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Overshield Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Pond Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Shadow Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Sonic Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Spooky Dash Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Storm Scout Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Tails Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master The Deer Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master Vampire Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cheat Master X-Ray Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Chester Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Crash Bandicoot Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Crown Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cube Batman Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cube Boss Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cube Dream Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cube Earth Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cube Fire Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cube Fishy Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cube Grim Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cube Punk Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cube Zero Point Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cursed Barry O’Fish Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cursed Chester Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cursed Exmarks Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cursed Halfpeel’d Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cursed Kelper Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cursed Lil’ Flacko Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cursed Lil’ Uzi Vert Jr. Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cursed Plundarrgh Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cursed Re-Pete Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cursed Sir Oscar the Second Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Cursed Squiplash Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Demon Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Dream Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Duck Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Dumpster Dive Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Earth Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Exmarks Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Fire Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Fishy Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Fortune Barry O’Fish Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Fortune Chester Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Fortune Exmarks Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Fortune Halfpeel’d Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Fortune Kelper Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Fortune Lil’ Flacko Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Fortune Lil’ Squibbly Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Fortune Lil’ Uzi Vert Jr. Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Fortune Mini Miku Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Fortune Plundarrgh Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Fortune Re-Pete Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Fortune Sir Oscar the Second Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Fortune Squiplash Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Fortune Wayfinder Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Galaxy Air Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Galaxy Aura Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Galaxy Batman Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Galaxy Boss Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Galaxy Demon Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Galaxy Dream Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Galaxy Duck Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Galaxy Earth Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Galaxy Fire Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Galaxy Fishy Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Galaxy Ghost Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Galaxy Grim Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Galaxy King Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Galaxy Llama Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Galaxy Peeky Peely Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Galaxy Punk Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Galaxy Seven Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Galaxy Striker Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Galaxy Water Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Galaxy Zero Point Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gem Aura Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gem Demon Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gem Duck Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gem Earth Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gem Grim Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gem Llama Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gem Water Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gem Zero Point Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Ghost Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold 8-Bit Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Adventure Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Air Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Aura Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Barry O’Fish Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Batman Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Birthday Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Blinky Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Boss Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Bush Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Chester Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Crash Bandicoot Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Crown Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Demon Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Dream Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Duck Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Dumpster Dive Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Earth Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Fire Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Fishy Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Ghost Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Grim Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Halfpeel’d Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Honey Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Jackrabbit Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Jonesy Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Kelper Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Killswitch Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold King Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Klombo Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Lil’ Squibbly Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Lil’ Uzi Vert Jr. Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Llama Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Mini Miku Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Morgana Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold One Wish Willow Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Onigiri Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Overshield Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Peeky Peely Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Pond Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Punk Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Seven Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Shadow Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Sonic Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Spooky Dash Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Storm Scout Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Striker Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Tails Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold The Deer Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Vampire Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Water Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold X-Ray Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gold Zero Point Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Grim Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gummy Air Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gummy Aura Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gummy Batman Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gummy Boss Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gummy Demon Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gummy Dream Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gummy Duck Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gummy Earth Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gummy Fire Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gummy Fishy Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gummy Ghost Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gummy Grim Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gummy King Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gummy Llama Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gummy Peeky Peely Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gummy Punk Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gummy Seven Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gummy Striker Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gummy Water Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Gummy Zero Point Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Halfpeel’d Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Holofoil Air Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Holofoil Batman Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Holofoil Fire Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Holofoil Ghost Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Holofoil Grim Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Holofoil King Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Holofoil Peeky Peely Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Holofoil Seven Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Holofoil Striker Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Holofoil Water Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Holofoil Zero Point Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Honey Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Ironmouse Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Jackrabbit Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "John Wick Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Jonesy Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Kelper Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Killswitch Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "King Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Klombo Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Lil’ Flacko Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Lil’ Squibbly Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Lil’ Uzi Vert Jr. Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Llama Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker 8-Bit Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Adventure Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Birthday Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Blinky Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Bush Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Crash Bandicoot Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Crown Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Dumpster Dive Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Honey Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Jackrabbit Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Jonesy Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Killswitch Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Klombo Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Morgana Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker One Wish Willow Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Onigiri Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Overshield Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Pond Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Shadow Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Sonic Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Spooky Dash Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Storm Scout Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Tails Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker The Deer Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker Vampire Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Loot Hacker X-Ray Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Mega Man Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Mini Miku Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Morgana Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "One Wish Willow Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Onigiri Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Overshield Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Peeky Peely Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Plundarrgh Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Pollo Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Pond Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Punk Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Quack Adventure Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Quack Bush Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Quack Earth Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Quack Fire Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Quack Jonesy Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Quack Klombo Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Quack Spooky Dash Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Quack Water Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Quack Zero Point Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Re-Pete Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Seven Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Shadow Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Sir Oscar the Second Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Sonic Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Spooky Dash Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Squiplash Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Storm Scout Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Striker Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Sweet Dreams Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Tails Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "The Deer Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Transponder Snail Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat 8-Bit Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Adventure Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Birthday Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Blinky Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Bush Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Crash Bandicoot Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Crown Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Dumpster Dive Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Honey Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Jackrabbit Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Jonesy Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Killswitch Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Klombo Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Morgana Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat One Wish Willow Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Onigiri Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Overshield Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Pond Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Shadow Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Sonic Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Spooky Dash Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Storm Scout Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Tails Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat The Deer Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat Vampire Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Trick or Treat X-Ray Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Vampire Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Vini Jr. Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Water Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Wayfinder Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "X-Ray Sprite"
+ },
+ {
+  "player": "Ale",
+  "sprite": "Zero Point Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "8-Bit Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Adventure Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Air Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Aura Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Barry O’Fish Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Batman Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Birthday Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Blinky Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Boss Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter 8-Bit Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Adventure Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Birthday Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Blinky Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Bush Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Crash Bandicoot Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Crown Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Dumpster Dive Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Honey Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Jackrabbit Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Jonesy Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Killswitch Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Klombo Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Morgana Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter One Wish Willow Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Onigiri Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Overshield Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Pond Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Shadow Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Sonic Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Spooky Dash Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Storm Scout Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Tails Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter The Deer Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter Vampire Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bounty Hunter X-Ray Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Burnt Peanut"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Bush Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master 8-Bit Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Adventure Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Birthday Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Blinky Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Bush Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Crash Bandicoot Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Crown Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Dumpster Dive Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Honey Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Jackrabbit Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Jonesy Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Killswitch Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Klombo Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Morgana Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master One Wish Willow Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Onigiri Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Overshield Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Pond Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Shadow Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Sonic Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Spooky Dash Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Storm Scout Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Tails Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master The Deer Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master Vampire Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cheat Master X-Ray Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Chester Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Crash Bandicoot Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Crown Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cube Batman Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cube Boss Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cube Dream Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cube Earth Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cube Fire Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cube Fishy Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cube Grim Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cube Punk Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cube Zero Point Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Cursed Barry O’Fish Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Demon Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Dream Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Duck Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Dumpster Dive Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Earth Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Exmarks Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Fire Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Fishy Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Fortune Barry O’Fish Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Fortune Chester Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Fortune Exmarks Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Fortune Halfpeel’d Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Fortune Kelper Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Fortune Lil’ Flacko Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Fortune Lil’ Squibbly Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Fortune Plundarrgh Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Fortune Re-Pete Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Fortune Wayfinder Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Galaxy Air Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Galaxy Aura Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Galaxy Batman Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Galaxy Boss Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Galaxy Demon Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Galaxy Dream Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Galaxy Duck Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Galaxy Earth Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Galaxy Fire Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Galaxy Fishy Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Galaxy Ghost Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Galaxy Grim Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Galaxy King Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Galaxy Llama Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Galaxy Peeky Peely Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Galaxy Punk Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Galaxy Seven Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Galaxy Striker Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Galaxy Water Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Galaxy Zero Point Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gem Aura Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gem Demon Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gem Duck Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gem Earth Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gem Grim Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gem Llama Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gem Water Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gem Zero Point Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Ghost Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold 8-Bit Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Adventure Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Air Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Aura Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Batman Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Birthday Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Blinky Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Boss Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Bush Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Crash Bandicoot Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Crown Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Demon Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Dream Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Duck Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Dumpster Dive Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Earth Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Fire Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Fishy Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Ghost Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Grim Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Honey Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Jackrabbit Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Jonesy Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Killswitch Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold King Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Klombo Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Llama Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Morgana Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold One Wish Willow Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Onigiri Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Overshield Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Peeky Peely Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Pond Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Punk Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Seven Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Shadow Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Sonic Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Spooky Dash Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Storm Scout Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Striker Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Tails Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold The Deer Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Vampire Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Water Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold X-Ray Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gold Zero Point Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Grim Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gummy Air Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gummy Aura Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gummy Batman Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gummy Boss Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gummy Demon Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gummy Dream Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gummy Duck Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gummy Earth Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gummy Fire Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gummy Fishy Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gummy Ghost Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gummy Grim Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gummy King Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gummy Llama Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gummy Peeky Peely Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gummy Punk Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gummy Seven Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gummy Striker Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gummy Water Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Gummy Zero Point Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Halfpeel’d Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Holofoil Air Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Holofoil Batman Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Holofoil Fire Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Holofoil Ghost Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Holofoil Grim Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Holofoil King Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Holofoil Peeky Peely Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Holofoil Seven Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Holofoil Striker Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Holofoil Water Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Holofoil Zero Point Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Honey Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Ironmouse Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Jackrabbit Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "John Wick Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Jonesy Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Kelper Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Killswitch Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "King Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Klombo Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Lil’ Flacko Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Lil’ Squibbly Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Lil’ Uzi Vert Jr. Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Llama Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker 8-Bit Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Adventure Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Birthday Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Blinky Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Bush Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Crash Bandicoot Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Crown Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Dumpster Dive Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Honey Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Jackrabbit Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Jonesy Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Killswitch Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Klombo Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Morgana Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker One Wish Willow Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Onigiri Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Overshield Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Pond Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Shadow Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Sonic Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Spooky Dash Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Storm Scout Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Tails Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker The Deer Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker Vampire Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Loot Hacker X-Ray Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Mega Man Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Morgana Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "One Wish Willow Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Onigiri Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Overshield Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Peeky Peely Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Plundarrgh Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Pollo Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Pond Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Punk Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Quack Adventure Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Quack Bush Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Quack Earth Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Quack Fire Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Quack Jonesy Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Quack Klombo Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Quack Spooky Dash Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Quack Water Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Quack Zero Point Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Re-Pete Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Seven Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Shadow Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Sonic Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Spooky Dash Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Squiplash Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Storm Scout Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Striker Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Sweet Dreams Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Tails Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "The Deer Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Transponder Snail Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat 8-Bit Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Adventure Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Birthday Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Blinky Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Bush Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Crash Bandicoot Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Crown Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Dumpster Dive Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Honey Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Jackrabbit Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Jonesy Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Killswitch Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Klombo Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Morgana Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat One Wish Willow Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Onigiri Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Overshield Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Pond Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Shadow Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Sonic Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Spooky Dash Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Storm Scout Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Tails Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat The Deer Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat Vampire Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Trick or Treat X-Ray Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Vampire Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Vini Jr. Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Water Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Wayfinder Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "X-Ray Sprite"
+ },
+ {
+  "player": "Dany",
+  "sprite": "Zero Point Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "8-Bit Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Adventure Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Air Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Aura Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Barry O’Fish Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Batman Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Birthday Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Blinky Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Boss Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Bounty Hunter 8-Bit Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Bounty Hunter Adventure Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Bounty Hunter Bush Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Bounty Hunter Crown Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Bounty Hunter Dumpster Dive Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Bounty Hunter Honey Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Bounty Hunter Jackrabbit Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Bounty Hunter Jonesy Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Bounty Hunter Killswitch Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Bounty Hunter Onigiri Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Bounty Hunter Shadow Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Bounty Hunter Sonic Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Bounty Hunter Spooky Dash Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Bounty Hunter Tails Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Bounty Hunter Vampire Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Burnt Peanut"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Bush Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cheat Master 8-Bit Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cheat Master Adventure Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cheat Master Birthday Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cheat Master Blinky Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cheat Master Bush Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cheat Master Crown Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cheat Master Honey Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cheat Master Jackrabbit Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cheat Master Jonesy Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cheat Master Morgana Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cheat Master Onigiri Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cheat Master Overshield Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cheat Master Shadow Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cheat Master Sonic Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cheat Master Storm Scout Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cheat Master Tails Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cheat Master The Deer Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cheat Master X-Ray Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Chester Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Crash Bandicoot Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Crown Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cube Batman Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cube Boss Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cube Dream Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cube Earth Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cube Fire Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cube Fishy Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cube Grim Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cube Punk Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Cube Zero Point Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Demon Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Dream Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Duck Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Dumpster Dive Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Earth Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Exmarks Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Fire Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Fishy Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Fortune Barry O’Fish Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Fortune Chester Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Fortune Exmarks Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Fortune Halfpeel’d Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Fortune Kelper Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Fortune Lil’ Flacko Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Fortune Lil’ Squibbly Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Fortune Plundarrgh Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Fortune Re-Pete Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Fortune Squiplash Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Fortune Wayfinder Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Galaxy Air Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Galaxy Aura Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Galaxy Batman Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Galaxy Boss Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Galaxy Demon Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Galaxy Dream Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Galaxy Duck Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Galaxy Earth Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Galaxy Fire Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Galaxy Fishy Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Galaxy Ghost Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Galaxy Grim Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Galaxy King Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Galaxy Llama Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Galaxy Peeky Peely Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Galaxy Punk Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Galaxy Seven Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Galaxy Striker Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Galaxy Water Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Galaxy Zero Point Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gem Aura Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gem Demon Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gem Duck Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gem Earth Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gem Grim Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gem Llama Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gem Water Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gem Zero Point Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Ghost Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold 8-Bit Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Adventure Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Air Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Aura Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Batman Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Blinky Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Boss Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Bush Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Crown Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Demon Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Dream Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Duck Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Dumpster Dive Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Earth Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Fire Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Fishy Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Ghost Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Grim Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Jackrabbit Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Jonesy Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Killswitch Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold King Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Klombo Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Llama Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Morgana Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold One Wish Willow Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Onigiri Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Peeky Peely Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Pond Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Punk Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Seven Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Shadow Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Sonic Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Storm Scout Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Striker Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Tails Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold The Deer Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Vampire Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Water Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold X-Ray Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gold Zero Point Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Grim Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gummy Air Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gummy Aura Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gummy Batman Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gummy Boss Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gummy Demon Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gummy Dream Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gummy Duck Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gummy Earth Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gummy Fire Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gummy Fishy Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gummy Ghost Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gummy Grim Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gummy King Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gummy Llama Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gummy Peeky Peely Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gummy Punk Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gummy Seven Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gummy Striker Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gummy Water Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Gummy Zero Point Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Halfpeel’d Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Holofoil Air Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Holofoil Batman Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Holofoil Fire Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Holofoil Ghost Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Holofoil Grim Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Holofoil King Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Holofoil Peeky Peely Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Holofoil Seven Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Holofoil Striker Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Holofoil Water Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Holofoil Zero Point Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Honey Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Ironmouse Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Jackrabbit Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "John Wick Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Jonesy Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Kelper Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Killswitch Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "King Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Lil’ Flacko Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Lil’ Squibbly Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Lil’ Uzi Vert Jr. Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Llama Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker 8-Bit Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker Adventure Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker Birthday Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker Bush Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker Crash Bandicoot Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker Crown Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker Dumpster Dive Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker Honey Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker Jackrabbit Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker Jonesy Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker Killswitch Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker Klombo Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker Morgana Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker Onigiri Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker Pond Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker Shadow Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker Sonic Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker Spooky Dash Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker Storm Scout Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker Tails Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker Vampire Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Loot Hacker X-Ray Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Mega Man Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Morgana Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Onigiri Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Overshield Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Peeky Peely Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Plundarrgh Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Pollo Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Pond Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Punk Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Quack Earth Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Quack Fire Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Quack Water Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Quack Zero Point Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Re-Pete Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Seven Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Shadow Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Sonic Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Spooky Dash Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Squiplash Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Storm Scout Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Striker Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Sweet Dreams Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Tails Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "The Deer Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Transponder Snail Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Trick or Treat 8-Bit Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Trick or Treat Adventure Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Trick or Treat Birthday Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Trick or Treat Crown Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Trick or Treat Honey Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Trick or Treat Jackrabbit Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Trick or Treat Killswitch Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Trick or Treat Onigiri Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Trick or Treat Pond Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Trick or Treat Shadow Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Trick or Treat Storm Scout Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Trick or Treat Tails Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Trick or Treat The Deer Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Trick or Treat Vampire Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Trick or Treat X-Ray Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Vampire Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Vini Jr. Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Water Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Wayfinder Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "X-Ray Sprite"
+ },
+ {
+  "player": "Erik",
+  "sprite": "Zero Point Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "8-Bit Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Adventure Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Air Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Aura Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Barry O’Fish Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Batman Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Birthday Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Blinky Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Boss Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter 8-Bit Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Adventure Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Birthday Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Blinky Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Bush Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Crash Bandicoot Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Crown Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Dumpster Dive Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Honey Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Jackrabbit Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Jonesy Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Killswitch Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Klombo Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Morgana Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter One Wish Willow Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Onigiri Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Overshield Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Pond Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Shadow Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Sonic Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Spooky Dash Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Storm Scout Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Tails Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter The Deer Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter Vampire Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bounty Hunter X-Ray Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Burnt Peanut"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Bush Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master 8-Bit Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Adventure Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Birthday Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Blinky Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Bush Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Crash Bandicoot Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Crown Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Dumpster Dive Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Honey Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Jackrabbit Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Jonesy Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Killswitch Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Klombo Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Morgana Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master One Wish Willow Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Onigiri Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Overshield Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Pond Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Shadow Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Sonic Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Spooky Dash Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Storm Scout Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Tails Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master The Deer Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master Vampire Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cheat Master X-Ray Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Chester Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Crash Bandicoot Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Crown Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cube Batman Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cube Boss Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cube Dream Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cube Earth Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cube Fire Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cube Fishy Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cube Grim Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cube Punk Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cube Zero Point Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cursed Barry O’Fish Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cursed Chester Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cursed Exmarks Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cursed Halfpeel’d Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cursed Kelper Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cursed Lil’ Squibbly Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cursed Lil’ Uzi Vert Jr. Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cursed Re-Pete Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cursed Sir Oscar the Second Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cursed Squiplash Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Cursed Wayfinder Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Demon Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Dream Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Duck Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Dumpster Dive Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Earth Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Exmarks Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Fire Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Fishy Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Fortune Barry O’Fish Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Fortune Chester Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Fortune Exmarks Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Fortune Halfpeel’d Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Fortune Kelper Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Fortune Lil’ Flacko Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Fortune Lil’ Squibbly Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Fortune Lil’ Uzi Vert Jr. Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Fortune Plundarrgh Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Fortune Re-Pete Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Fortune Sir Oscar the Second Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Fortune Squiplash Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Fortune Wayfinder Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Galaxy Air Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Galaxy Aura Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Galaxy Batman Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Galaxy Boss Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Galaxy Demon Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Galaxy Dream Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Galaxy Duck Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Galaxy Earth Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Galaxy Fire Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Galaxy Fishy Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Galaxy Ghost Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Galaxy Grim Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Galaxy King Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Galaxy Llama Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Galaxy Peeky Peely Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Galaxy Punk Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Galaxy Seven Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Galaxy Striker Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Galaxy Water Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Galaxy Zero Point Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gem Aura Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gem Demon Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gem Duck Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gem Earth Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gem Grim Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gem Llama Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gem Water Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gem Zero Point Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Ghost Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold 8-Bit Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Adventure Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Air Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Aura Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Barry O’Fish Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Batman Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Birthday Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Blinky Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Boss Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Bush Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Chester Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Crash Bandicoot Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Crown Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Demon Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Dream Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Duck Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Dumpster Dive Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Earth Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Fire Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Fishy Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Ghost Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Grim Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Halfpeel’d Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Honey Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Jackrabbit Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Jonesy Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Killswitch Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold King Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Klombo Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Lil’ Squibbly Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Lil’ Uzi Vert Jr. Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Llama Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Morgana Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold One Wish Willow Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Onigiri Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Overshield Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Peeky Peely Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Pond Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Punk Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Re-Pete Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Seven Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Shadow Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Sir Oscar the Second Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Sonic Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Spooky Dash Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Squiplash Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Storm Scout Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Striker Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Tails Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold The Deer Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Vampire Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Water Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Wayfinder Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold X-Ray Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gold Zero Point Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Grim Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gummy Air Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gummy Aura Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gummy Batman Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gummy Boss Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gummy Demon Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gummy Dream Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gummy Duck Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gummy Earth Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gummy Fire Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gummy Fishy Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gummy Ghost Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gummy Grim Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gummy King Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gummy Llama Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gummy Peeky Peely Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gummy Punk Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gummy Seven Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gummy Striker Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gummy Water Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Gummy Zero Point Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Halfpeel’d Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Holofoil Air Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Holofoil Batman Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Holofoil Fire Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Holofoil Ghost Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Holofoil Grim Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Holofoil King Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Holofoil Peeky Peely Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Holofoil Seven Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Holofoil Striker Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Holofoil Water Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Holofoil Zero Point Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Honey Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Ironmouse Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Jackrabbit Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "John Wick Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Jonesy Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Kelper Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Killswitch Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "King Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Klombo Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Lil’ Flacko Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Lil’ Squibbly Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Lil’ Uzi Vert Jr. Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Llama Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker 8-Bit Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Adventure Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Birthday Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Blinky Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Bush Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Crash Bandicoot Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Crown Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Dumpster Dive Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Honey Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Jackrabbit Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Jonesy Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Killswitch Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Klombo Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Morgana Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker One Wish Willow Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Onigiri Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Overshield Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Pond Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Shadow Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Sonic Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Spooky Dash Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Storm Scout Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Tails Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker The Deer Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker Vampire Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Loot Hacker X-Ray Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Maddival"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Mega Man Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Mini Miku Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Morgana Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Nox"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Nox (Out of Time)"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "One Wish Willow Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Onigiri Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Overshield Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Peeky Peely Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Plundarrgh Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Pollo Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Pond Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Punk Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Quack Adventure Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Quack Bush Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Quack Earth Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Quack Fire Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Quack Jonesy Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Quack Klombo Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Quack Spooky Dash Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Quack Water Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Quack Zero Point Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Re-Pete Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Seven Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Shadow Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Sir Oscar the Second Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Sonic Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Specks"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Spooky Dash Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Squiplash Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Stitchup"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Storm Scout Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Striker Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Sweet Dreams Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Tails Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "The Deer Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Transponder Snail Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat 8-Bit Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Adventure Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Birthday Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Blinky Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Bush Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Crash Bandicoot Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Crown Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Dumpster Dive Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Honey Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Jackrabbit Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Jonesy Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Killswitch Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Klombo Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Morgana Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat One Wish Willow Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Onigiri Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Overshield Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Pond Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Shadow Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Sonic Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Spooky Dash Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Storm Scout Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Tails Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat The Deer Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat Vampire Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Trick or Treat X-Ray Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Vampire Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Vini Jr. Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Water Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Wayfinder Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "X-Ray Sprite"
+ },
+ {
+  "player": "Jimmy",
+  "sprite": "Zero Point Sprite"
+ }
+]

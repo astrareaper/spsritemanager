@@ -1,0 +1,30 @@
+[
+  {
+    "id": "c7s3",
+    "name": "Runners",
+    "short": "C7 S3",
+    "sort": 1,
+    "is_current": false
+  },
+  {
+    "id": "c7s4",
+    "name": "Override",
+    "short": "C7 S4",
+    "sort": 2,
+    "is_current": false
+  },
+  {
+    "id": "c7-mini",
+    "name": "Treasure Hunters",
+    "short": "C7 Mini",
+    "sort": 3,
+    "is_current": false
+  },
+  {
+    "id": "c8s1",
+    "name": "Fortnite Infinite",
+    "short": "C8 S1",
+    "sort": 4,
+    "is_current": true
+  }
+]

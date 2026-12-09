@@ -4,379 +4,4230 @@
     "base_name": "Water",
     "variant": "Base",
     "rarity": "Rare",
-    "season": "Chapter 7 Season 3",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/water-sprite.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/water-sprite.webp",
+    "seasons": [
+      "c8s1",
+      "c7s3"
+    ]
   },
   {
     "name": "Gold Water Sprite",
     "base_name": "Water",
     "variant": "Gold",
     "rarity": "Rare",
-    "season": "Chapter 7 Season 3",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/gold-water-sprite.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-water-sprite.webp",
+    "seasons": [
+      "c8s1",
+      "c7s3"
+    ]
   },
   {
     "name": "Gummy Water Sprite",
     "base_name": "Water",
     "variant": "Gummy",
     "rarity": "Rare",
-    "season": "Chapter 7 Season 3",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/gummy-water-sprite.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gummy-water-sprite.webp",
+    "seasons": [
+      "c8s1",
+      "c7s3"
+    ]
   },
   {
     "name": "Galaxy Water Sprite",
     "base_name": "Water",
     "variant": "Galaxy",
     "rarity": "Rare",
-    "season": "Chapter 7 Season 3",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/galaxy-water-sprite.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/galaxy-water-sprite.webp",
+    "seasons": [
+      "c8s1",
+      "c7s3"
+    ]
   },
   {
     "name": "Holofoil Water Sprite",
     "base_name": "Water",
     "variant": "Holofoil",
     "rarity": "Rare",
-    "season": "Chapter 7 Season 3",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/holofoil-water-sprite.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/holofoil-water-sprite.webp",
+    "seasons": [
+      "c8s1",
+      "c7s3"
+    ]
   },
   {
     "name": "Quack Water Sprite",
     "base_name": "Water",
     "variant": "Quack",
     "rarity": "Rare",
-    "season": "Chapter 7 Season 3",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/quack-water-sprite.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/quack-water-sprite.webp",
+    "seasons": [
+      "c8s1",
+      "c7s3"
+    ]
   },
   {
     "name": "Gem Water Sprite",
     "base_name": "Water",
     "variant": "Gem",
     "rarity": "Rare",
-    "season": "Chapter 7 Season 3",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/gem-water-sprite.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gem-water-sprite.webp",
+    "seasons": [
+      "c8s1",
+      "c7s3"
+    ]
   },
   {
     "name": "Ghost Sprite",
     "base_name": "Ghost",
     "variant": "Base",
     "rarity": "Epic",
-    "season": "Chapter 7 Season 3",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/ghost-sprite.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/ghost-sprite.webp",
+    "seasons": [
+      "c8s1",
+      "c7s3"
+    ]
   },
   {
     "name": "Gold Ghost Sprite",
     "base_name": "Ghost",
     "variant": "Gold",
     "rarity": "Epic",
-    "season": "Chapter 7 Season 3",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/gold-ghost-sprite.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-ghost-sprite.webp",
+    "seasons": [
+      "c8s1",
+      "c7s3"
+    ]
   },
   {
     "name": "Gummy Ghost Sprite",
     "base_name": "Ghost",
     "variant": "Gummy",
     "rarity": "Epic",
-    "season": "Chapter 7 Season 3",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/gummy-ghost-sprite.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gummy-ghost-sprite.webp",
+    "seasons": [
+      "c8s1",
+      "c7s3"
+    ]
   },
   {
     "name": "Galaxy Ghost Sprite",
     "base_name": "Ghost",
     "variant": "Galaxy",
     "rarity": "Epic",
-    "season": "Chapter 7 Season 3",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/galaxy-ghost-sprite.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/galaxy-ghost-sprite.webp",
+    "seasons": [
+      "c8s1",
+      "c7s3"
+    ]
   },
   {
     "name": "Holofoil Ghost Sprite",
     "base_name": "Ghost",
     "variant": "Holofoil",
     "rarity": "Epic",
-    "season": "Chapter 7 Season 3",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/holofoil-ghost-sprite.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/holofoil-ghost-sprite.webp",
+    "seasons": [
+      "c8s1",
+      "c7s3"
+    ]
   },
   {
     "name": "Peeky Peely Sprite",
     "base_name": "Peeky Peely",
     "variant": "Base",
     "rarity": "Legendary",
-    "season": "Chapter 7 Season 3",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/peeky-peely-sprite.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/peeky-peely-sprite.webp",
+    "seasons": [
+      "c8s1",
+      "c7s3"
+    ]
   },
   {
     "name": "Gold Peeky Peely Sprite",
     "base_name": "Peeky Peely",
     "variant": "Gold",
     "rarity": "Legendary",
-    "season": "Chapter 7 Season 3",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/gold-peeky-peely-sprite.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-peeky-peely-sprite.webp",
+    "seasons": [
+      "c8s1",
+      "c7s3"
+    ]
   },
   {
     "name": "Gummy Peeky Peely Sprite",
     "base_name": "Peeky Peely",
     "variant": "Gummy",
     "rarity": "Legendary",
-    "season": "Chapter 7 Season 3",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/gummy-peeky-peely-sprite.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gummy-peeky-peely-sprite.webp",
+    "seasons": [
+      "c8s1",
+      "c7s3"
+    ]
   },
   {
     "name": "Galaxy Peeky Peely Sprite",
     "base_name": "Peeky Peely",
     "variant": "Galaxy",
     "rarity": "Legendary",
-    "season": "Chapter 7 Season 3",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/galaxy-peeky-peely-sprite.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/galaxy-peeky-peely-sprite.webp",
+    "seasons": [
+      "c8s1",
+      "c7s3"
+    ]
   },
   {
     "name": "Holofoil Peeky Peely Sprite",
     "base_name": "Peeky Peely",
     "variant": "Holofoil",
     "rarity": "Legendary",
-    "season": "Chapter 7 Season 3",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/holofoil-peeky-peely-sprite.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/holofoil-peeky-peely-sprite.webp",
+    "seasons": [
+      "c8s1",
+      "c7s3"
+    ]
+  },
+  {
+    "name": "Fire Sprite",
+    "base_name": "Fire",
+    "variant": "Base",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/fire-sprite.webp"
+  },
+  {
+    "name": "Gold Fire Sprite",
+    "base_name": "Fire",
+    "variant": "Gold",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-fire-sprite.webp"
+  },
+  {
+    "name": "Gummy Fire Sprite",
+    "base_name": "Fire",
+    "variant": "Gummy",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gummy-fire-sprite.webp"
+  },
+  {
+    "name": "Galaxy Fire Sprite",
+    "base_name": "Fire",
+    "variant": "Galaxy",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/galaxy-fire-sprite.webp"
+  },
+  {
+    "name": "Holofoil Fire Sprite",
+    "base_name": "Fire",
+    "variant": "Holofoil",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/holofoil-fire-sprite.webp"
+  },
+  {
+    "name": "Cube Fire Sprite",
+    "base_name": "Fire",
+    "variant": "Cube",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cube-fire-sprite.webp"
+  },
+  {
+    "name": "Quack Fire Sprite",
+    "base_name": "Fire",
+    "variant": "Quack",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/quack-fire-sprite.webp"
+  },
+  {
+    "name": "Earth Sprite",
+    "base_name": "Earth",
+    "variant": "Base",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/earth-sprite.webp"
+  },
+  {
+    "name": "Gold Earth Sprite",
+    "base_name": "Earth",
+    "variant": "Gold",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-earth-sprite.webp"
+  },
+  {
+    "name": "Gummy Earth Sprite",
+    "base_name": "Earth",
+    "variant": "Gummy",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gummy-earth-sprite.webp"
+  },
+  {
+    "name": "Galaxy Earth Sprite",
+    "base_name": "Earth",
+    "variant": "Galaxy",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/galaxy-earth-sprite.webp"
+  },
+  {
+    "name": "Cube Earth Sprite",
+    "base_name": "Earth",
+    "variant": "Cube",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cube-earth-sprite.webp"
+  },
+  {
+    "name": "Quack Earth Sprite",
+    "base_name": "Earth",
+    "variant": "Quack",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/quack-earth-sprite.webp"
+  },
+  {
+    "name": "Gem Earth Sprite",
+    "base_name": "Earth",
+    "variant": "Gem",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gem-earth-sprite.webp"
+  },
+  {
+    "name": "Duck Sprite",
+    "base_name": "Duck",
+    "variant": "Base",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/duck-sprite.webp"
+  },
+  {
+    "name": "Gold Duck Sprite",
+    "base_name": "Duck",
+    "variant": "Gold",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-duck-sprite.webp"
+  },
+  {
+    "name": "Gummy Duck Sprite",
+    "base_name": "Duck",
+    "variant": "Gummy",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gummy-duck-sprite.webp"
+  },
+  {
+    "name": "Galaxy Duck Sprite",
+    "base_name": "Duck",
+    "variant": "Galaxy",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/galaxy-duck-sprite.webp"
+  },
+  {
+    "name": "Gem Duck Sprite",
+    "base_name": "Duck",
+    "variant": "Gem",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gem-duck-sprite.webp"
+  },
+  {
+    "name": "King Sprite",
+    "base_name": "King",
+    "variant": "Base",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/king-sprite.webp"
+  },
+  {
+    "name": "Gold King Sprite",
+    "base_name": "King",
+    "variant": "Gold",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-king-sprite.webp"
+  },
+  {
+    "name": "Gummy King Sprite",
+    "base_name": "King",
+    "variant": "Gummy",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gummy-king-sprite.webp"
+  },
+  {
+    "name": "Galaxy King Sprite",
+    "base_name": "King",
+    "variant": "Galaxy",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/galaxy-king-sprite.webp"
+  },
+  {
+    "name": "Holofoil King Sprite",
+    "base_name": "King",
+    "variant": "Holofoil",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/holofoil-king-sprite.webp"
+  },
+  {
+    "name": "Punk Sprite",
+    "base_name": "Punk",
+    "variant": "Base",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/punk-sprite.webp"
+  },
+  {
+    "name": "Gold Punk Sprite",
+    "base_name": "Punk",
+    "variant": "Gold",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-punk-sprite.webp"
+  },
+  {
+    "name": "Gummy Punk Sprite",
+    "base_name": "Punk",
+    "variant": "Gummy",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gummy-punk-sprite.webp"
+  },
+  {
+    "name": "Galaxy Punk Sprite",
+    "base_name": "Punk",
+    "variant": "Galaxy",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/galaxy-punk-sprite.webp"
+  },
+  {
+    "name": "Cube Punk Sprite",
+    "base_name": "Punk",
+    "variant": "Cube",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cube-punk-sprite.webp"
+  },
+  {
+    "name": "Dream Sprite",
+    "base_name": "Dream",
+    "variant": "Base",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/dream-sprite.webp"
+  },
+  {
+    "name": "Gold Dream Sprite",
+    "base_name": "Dream",
+    "variant": "Gold",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-dream-sprite.webp"
+  },
+  {
+    "name": "Gummy Dream Sprite",
+    "base_name": "Dream",
+    "variant": "Gummy",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gummy-dream-sprite.webp"
+  },
+  {
+    "name": "Galaxy Dream Sprite",
+    "base_name": "Dream",
+    "variant": "Galaxy",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/galaxy-dream-sprite.webp"
+  },
+  {
+    "name": "Cube Dream Sprite",
+    "base_name": "Dream",
+    "variant": "Cube",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cube-dream-sprite.webp"
+  },
+  {
+    "name": "Striker Sprite",
+    "base_name": "Striker",
+    "variant": "Base",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/striker-sprite.webp"
+  },
+  {
+    "name": "Gold Striker Sprite",
+    "base_name": "Striker",
+    "variant": "Gold",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-striker-sprite.webp"
+  },
+  {
+    "name": "Gummy Striker Sprite",
+    "base_name": "Striker",
+    "variant": "Gummy",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gummy-striker-sprite.webp"
+  },
+  {
+    "name": "Galaxy Striker Sprite",
+    "base_name": "Striker",
+    "variant": "Galaxy",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/galaxy-striker-sprite.webp"
+  },
+  {
+    "name": "Holofoil Striker Sprite",
+    "base_name": "Striker",
+    "variant": "Holofoil",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/holofoil-striker-sprite.webp"
+  },
+  {
+    "name": "Air Sprite",
+    "base_name": "Air",
+    "variant": "Base",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/air-sprite.webp"
+  },
+  {
+    "name": "Gold Air Sprite",
+    "base_name": "Air",
+    "variant": "Gold",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-air-sprite.webp"
+  },
+  {
+    "name": "Gummy Air Sprite",
+    "base_name": "Air",
+    "variant": "Gummy",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gummy-air-sprite.webp"
+  },
+  {
+    "name": "Galaxy Air Sprite",
+    "base_name": "Air",
+    "variant": "Galaxy",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/galaxy-air-sprite.webp"
+  },
+  {
+    "name": "Holofoil Air Sprite",
+    "base_name": "Air",
+    "variant": "Holofoil",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/holofoil-air-sprite.webp"
+  },
+  {
+    "name": "Demon Sprite",
+    "base_name": "Demon",
+    "variant": "Base",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/demon-sprite.webp"
+  },
+  {
+    "name": "Gold Demon Sprite",
+    "base_name": "Demon",
+    "variant": "Gold",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-demon-sprite.webp"
+  },
+  {
+    "name": "Gummy Demon Sprite",
+    "base_name": "Demon",
+    "variant": "Gummy",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gummy-demon-sprite.webp"
+  },
+  {
+    "name": "Galaxy Demon Sprite",
+    "base_name": "Demon",
+    "variant": "Galaxy",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/galaxy-demon-sprite.webp"
+  },
+  {
+    "name": "Gem Demon Sprite",
+    "base_name": "Demon",
+    "variant": "Gem",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gem-demon-sprite.webp"
+  },
+  {
+    "name": "Aura Sprite",
+    "base_name": "Aura",
+    "variant": "Base",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/aura-sprite.webp"
+  },
+  {
+    "name": "Gold Aura Sprite",
+    "base_name": "Aura",
+    "variant": "Gold",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-aura-sprite.webp"
+  },
+  {
+    "name": "Gummy Aura Sprite",
+    "base_name": "Aura",
+    "variant": "Gummy",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gummy-aura-sprite.webp"
+  },
+  {
+    "name": "Galaxy Aura Sprite",
+    "base_name": "Aura",
+    "variant": "Galaxy",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/galaxy-aura-sprite.webp"
+  },
+  {
+    "name": "Gem Aura Sprite",
+    "base_name": "Aura",
+    "variant": "Gem",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gem-aura-sprite.webp"
+  },
+  {
+    "name": "Seven Sprite",
+    "base_name": "Seven",
+    "variant": "Base",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/seven-sprite.webp"
+  },
+  {
+    "name": "Gold Seven Sprite",
+    "base_name": "Seven",
+    "variant": "Gold",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-seven-sprite.webp"
+  },
+  {
+    "name": "Gummy Seven Sprite",
+    "base_name": "Seven",
+    "variant": "Gummy",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gummy-seven-sprite.webp"
+  },
+  {
+    "name": "Galaxy Seven Sprite",
+    "base_name": "Seven",
+    "variant": "Galaxy",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/galaxy-seven-sprite.webp"
+  },
+  {
+    "name": "Holofoil Seven Sprite",
+    "base_name": "Seven",
+    "variant": "Holofoil",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/holofoil-seven-sprite.webp"
+  },
+  {
+    "name": "Grim Sprite",
+    "base_name": "Grim",
+    "variant": "Base",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/grim-sprite.webp"
+  },
+  {
+    "name": "Gold Grim Sprite",
+    "base_name": "Grim",
+    "variant": "Gold",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-grim-sprite.webp"
+  },
+  {
+    "name": "Gummy Grim Sprite",
+    "base_name": "Grim",
+    "variant": "Gummy",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gummy-grim-sprite.webp"
+  },
+  {
+    "name": "Galaxy Grim Sprite",
+    "base_name": "Grim",
+    "variant": "Galaxy",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/galaxy-grim-sprite.webp"
+  },
+  {
+    "name": "Cube Grim Sprite",
+    "base_name": "Grim",
+    "variant": "Cube",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cube-grim-sprite.webp"
+  },
+  {
+    "name": "Holofoil Grim Sprite",
+    "base_name": "Grim",
+    "variant": "Holofoil",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/holofoil-grim-sprite.webp"
+  },
+  {
+    "name": "Gem Grim Sprite",
+    "base_name": "Grim",
+    "variant": "Gem",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gem-grim-sprite.webp"
+  },
+  {
+    "name": "Boss Sprite",
+    "base_name": "Boss",
+    "variant": "Base",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/boss-sprite.webp"
+  },
+  {
+    "name": "Gold Boss Sprite",
+    "base_name": "Boss",
+    "variant": "Gold",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-boss-sprite.webp"
+  },
+  {
+    "name": "Gummy Boss Sprite",
+    "base_name": "Boss",
+    "variant": "Gummy",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gummy-boss-sprite.webp"
+  },
+  {
+    "name": "Galaxy Boss Sprite",
+    "base_name": "Boss",
+    "variant": "Galaxy",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/galaxy-boss-sprite.webp"
+  },
+  {
+    "name": "Cube Boss Sprite",
+    "base_name": "Boss",
+    "variant": "Cube",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cube-boss-sprite.webp"
+  },
+  {
+    "name": "Burnt Peanut",
+    "base_name": "Burnt Peanut",
+    "variant": "Base",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/burnt-peanut.webp"
+  },
+  {
+    "name": "Fishy Sprite",
+    "base_name": "Fishy",
+    "variant": "Base",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/fishy-sprite.webp"
+  },
+  {
+    "name": "Gold Fishy Sprite",
+    "base_name": "Fishy",
+    "variant": "Gold",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-fishy-sprite.webp"
+  },
+  {
+    "name": "Gummy Fishy Sprite",
+    "base_name": "Fishy",
+    "variant": "Gummy",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gummy-fishy-sprite.webp"
+  },
+  {
+    "name": "Galaxy Fishy Sprite",
+    "base_name": "Fishy",
+    "variant": "Galaxy",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/galaxy-fishy-sprite.webp"
+  },
+  {
+    "name": "Cube Fishy Sprite",
+    "base_name": "Fishy",
+    "variant": "Cube",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cube-fishy-sprite.webp"
+  },
+  {
+    "name": "Zero Point Sprite",
+    "base_name": "Zero Point",
+    "variant": "Base",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/zero-point-sprite.webp"
+  },
+  {
+    "name": "Gold Zero Point Sprite",
+    "base_name": "Zero Point",
+    "variant": "Gold",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-zero-point-sprite.webp"
+  },
+  {
+    "name": "Gummy Zero Point Sprite",
+    "base_name": "Zero Point",
+    "variant": "Gummy",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gummy-zero-point-sprite.webp"
+  },
+  {
+    "name": "Galaxy Zero Point Sprite",
+    "base_name": "Zero Point",
+    "variant": "Galaxy",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/galaxy-zero-point-sprite.webp"
+  },
+  {
+    "name": "Holofoil Zero Point Sprite",
+    "base_name": "Zero Point",
+    "variant": "Holofoil",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/holofoil-zero-point-sprite.webp"
+  },
+  {
+    "name": "Cube Zero Point Sprite",
+    "base_name": "Zero Point",
+    "variant": "Cube",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cube-zero-point-sprite.webp"
+  },
+  {
+    "name": "Quack Zero Point Sprite",
+    "base_name": "Zero Point",
+    "variant": "Quack",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/quack-zero-point-sprite.webp"
+  },
+  {
+    "name": "Gem Zero Point Sprite",
+    "base_name": "Zero Point",
+    "variant": "Gem",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gem-zero-point-sprite.webp"
+  },
+  {
+    "name": "Batman Sprite",
+    "base_name": "Batman",
+    "variant": "Base",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/batman-sprite.webp"
+  },
+  {
+    "name": "Gold Batman Sprite",
+    "base_name": "Batman",
+    "variant": "Gold",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-batman-sprite.webp"
+  },
+  {
+    "name": "Gummy Batman Sprite",
+    "base_name": "Batman",
+    "variant": "Gummy",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gummy-batman-sprite.webp"
+  },
+  {
+    "name": "Galaxy Batman Sprite",
+    "base_name": "Batman",
+    "variant": "Galaxy",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/galaxy-batman-sprite.webp"
+  },
+  {
+    "name": "Holofoil Batman Sprite",
+    "base_name": "Batman",
+    "variant": "Holofoil",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/holofoil-batman-sprite.webp"
+  },
+  {
+    "name": "Cube Batman Sprite",
+    "base_name": "Batman",
+    "variant": "Cube",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cube-batman-sprite.webp"
+  },
+  {
+    "name": "Llama Sprite",
+    "base_name": "Llama",
+    "variant": "Base",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/llama-sprite.webp"
+  },
+  {
+    "name": "Gold Llama Sprite",
+    "base_name": "Llama",
+    "variant": "Gold",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-llama-sprite.webp"
+  },
+  {
+    "name": "Gummy Llama Sprite",
+    "base_name": "Llama",
+    "variant": "Gummy",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gummy-llama-sprite.webp"
+  },
+  {
+    "name": "Galaxy Llama Sprite",
+    "base_name": "Llama",
+    "variant": "Galaxy",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/galaxy-llama-sprite.webp"
+  },
+  {
+    "name": "Gem Llama Sprite",
+    "base_name": "Llama",
+    "variant": "Gem",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gem-llama-sprite.webp"
+  },
+  {
+    "name": "Vini Jr. Sprite",
+    "base_name": "Vini Jr.",
+    "variant": "Base",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/vini-jr-sprite.webp"
+  },
+  {
+    "name": "Pollo Sprite",
+    "base_name": "Pollo",
+    "variant": "Base",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/pollo-sprite.webp"
+  },
+  {
+    "name": "John Wick Sprite",
+    "base_name": "John Wick",
+    "variant": "Base",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/john-wick-sprite.webp"
+  },
+  {
+    "name": "Ironmouse Sprite",
+    "base_name": "Ironmouse",
+    "variant": "Base",
+    "seasons": [
+      "c7s3"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/ironmouse-sprite.webp"
+  },
+  {
+    "name": "Jackrabbit Sprite",
+    "base_name": "Jackrabbit",
+    "variant": "Base",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/jackrabbit-sprite.webp"
+  },
+  {
+    "name": "Gold Jackrabbit Sprite",
+    "base_name": "Jackrabbit",
+    "variant": "Gold",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-jackrabbit-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Jackrabbit Sprite",
+    "base_name": "Jackrabbit",
+    "variant": "Cheat Master",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-jackrabbit-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Jackrabbit Sprite",
+    "base_name": "Jackrabbit",
+    "variant": "Loot Hacker",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-jackrabbit-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Jackrabbit Sprite",
+    "base_name": "Jackrabbit",
+    "variant": "Bounty Hunter",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-jackrabbit-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Jackrabbit Sprite",
+    "base_name": "Jackrabbit",
+    "variant": "Trick or Treat",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-jackrabbit-sprite.webp"
+  },
+  {
+    "name": "Shadow Sprite",
+    "base_name": "Shadow",
+    "variant": "Base",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/shadow-sprite.webp"
+  },
+  {
+    "name": "Gold Shadow Sprite",
+    "base_name": "Shadow",
+    "variant": "Gold",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-shadow-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Shadow Sprite",
+    "base_name": "Shadow",
+    "variant": "Cheat Master",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-shadow-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Shadow Sprite",
+    "base_name": "Shadow",
+    "variant": "Loot Hacker",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-shadow-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Shadow Sprite",
+    "base_name": "Shadow",
+    "variant": "Bounty Hunter",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-shadow-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Shadow Sprite",
+    "base_name": "Shadow",
+    "variant": "Trick or Treat",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-shadow-sprite.webp"
+  },
+  {
+    "name": "Bush Sprite",
+    "base_name": "Bush",
+    "variant": "Base",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bush-sprite.webp"
+  },
+  {
+    "name": "Gold Bush Sprite",
+    "base_name": "Bush",
+    "variant": "Gold",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-bush-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Bush Sprite",
+    "base_name": "Bush",
+    "variant": "Cheat Master",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-bush-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Bush Sprite",
+    "base_name": "Bush",
+    "variant": "Loot Hacker",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-bush-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Bush Sprite",
+    "base_name": "Bush",
+    "variant": "Bounty Hunter",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-bush-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Bush Sprite",
+    "base_name": "Bush",
+    "variant": "Trick or Treat",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-bush-sprite.webp"
+  },
+  {
+    "name": "Quack Bush Sprite",
+    "base_name": "Bush",
+    "variant": "Quack",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/quack-bush-sprite.webp"
+  },
+  {
+    "name": "Tails Sprite",
+    "base_name": "Tails",
+    "variant": "Base",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/tails-sprite.webp"
+  },
+  {
+    "name": "Gold Tails Sprite",
+    "base_name": "Tails",
+    "variant": "Gold",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-tails-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Tails Sprite",
+    "base_name": "Tails",
+    "variant": "Cheat Master",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-tails-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Tails Sprite",
+    "base_name": "Tails",
+    "variant": "Loot Hacker",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-tails-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Tails Sprite",
+    "base_name": "Tails",
+    "variant": "Bounty Hunter",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-tails-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Tails Sprite",
+    "base_name": "Tails",
+    "variant": "Trick or Treat",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-tails-sprite.webp"
+  },
+  {
+    "name": "Killswitch Sprite",
+    "base_name": "Killswitch",
+    "variant": "Base",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/killswitch-sprite.webp"
+  },
+  {
+    "name": "Gold Killswitch Sprite",
+    "base_name": "Killswitch",
+    "variant": "Gold",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-killswitch-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Killswitch Sprite",
+    "base_name": "Killswitch",
+    "variant": "Cheat Master",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-killswitch-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Killswitch Sprite",
+    "base_name": "Killswitch",
+    "variant": "Loot Hacker",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-killswitch-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Killswitch Sprite",
+    "base_name": "Killswitch",
+    "variant": "Bounty Hunter",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-killswitch-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Killswitch Sprite",
+    "base_name": "Killswitch",
+    "variant": "Trick or Treat",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-killswitch-sprite.webp"
+  },
+  {
+    "name": "Adventure Sprite",
+    "base_name": "Adventure",
+    "variant": "Base",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/adventure-sprite.webp"
+  },
+  {
+    "name": "Gold Adventure Sprite",
+    "base_name": "Adventure",
+    "variant": "Gold",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-adventure-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Adventure Sprite",
+    "base_name": "Adventure",
+    "variant": "Cheat Master",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-adventure-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Adventure Sprite",
+    "base_name": "Adventure",
+    "variant": "Loot Hacker",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-adventure-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Adventure Sprite",
+    "base_name": "Adventure",
+    "variant": "Bounty Hunter",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-adventure-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Adventure Sprite",
+    "base_name": "Adventure",
+    "variant": "Trick or Treat",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-adventure-sprite.webp"
+  },
+  {
+    "name": "Quack Adventure Sprite",
+    "base_name": "Adventure",
+    "variant": "Quack",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/quack-adventure-sprite.webp"
+  },
+  {
+    "name": "Klombo Sprite",
+    "base_name": "Klombo",
+    "variant": "Base",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/klombo-sprite.webp"
+  },
+  {
+    "name": "Gold Klombo Sprite",
+    "base_name": "Klombo",
+    "variant": "Gold",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-klombo-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Klombo Sprite",
+    "base_name": "Klombo",
+    "variant": "Cheat Master",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-klombo-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Klombo Sprite",
+    "base_name": "Klombo",
+    "variant": "Loot Hacker",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-klombo-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Klombo Sprite",
+    "base_name": "Klombo",
+    "variant": "Bounty Hunter",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-klombo-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Klombo Sprite",
+    "base_name": "Klombo",
+    "variant": "Trick or Treat",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-klombo-sprite.webp"
+  },
+  {
+    "name": "Quack Klombo Sprite",
+    "base_name": "Klombo",
+    "variant": "Quack",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/quack-klombo-sprite.webp"
+  },
+  {
+    "name": "Jonesy Sprite",
+    "base_name": "Jonesy",
+    "variant": "Base",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/jonesy-sprite.webp"
+  },
+  {
+    "name": "Gold Jonesy Sprite",
+    "base_name": "Jonesy",
+    "variant": "Gold",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-jonesy-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Jonesy Sprite",
+    "base_name": "Jonesy",
+    "variant": "Cheat Master",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-jonesy-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Jonesy Sprite",
+    "base_name": "Jonesy",
+    "variant": "Loot Hacker",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-jonesy-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Jonesy Sprite",
+    "base_name": "Jonesy",
+    "variant": "Bounty Hunter",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-jonesy-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Jonesy Sprite",
+    "base_name": "Jonesy",
+    "variant": "Trick or Treat",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-jonesy-sprite.webp"
+  },
+  {
+    "name": "Quack Jonesy Sprite",
+    "base_name": "Jonesy",
+    "variant": "Quack",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/quack-jonesy-sprite.webp"
+  },
+  {
+    "name": "Sonic Sprite",
+    "base_name": "Sonic",
+    "variant": "Base",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/sonic-sprite.webp"
+  },
+  {
+    "name": "Gold Sonic Sprite",
+    "base_name": "Sonic",
+    "variant": "Gold",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-sonic-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Sonic Sprite",
+    "base_name": "Sonic",
+    "variant": "Cheat Master",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-sonic-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Sonic Sprite",
+    "base_name": "Sonic",
+    "variant": "Loot Hacker",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-sonic-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Sonic Sprite",
+    "base_name": "Sonic",
+    "variant": "Bounty Hunter",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-sonic-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Sonic Sprite",
+    "base_name": "Sonic",
+    "variant": "Trick or Treat",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-sonic-sprite.webp"
+  },
+  {
+    "name": "Crown Sprite",
+    "base_name": "Crown",
+    "variant": "Base",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/crown-sprite.webp"
+  },
+  {
+    "name": "Gold Crown Sprite",
+    "base_name": "Crown",
+    "variant": "Gold",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-crown-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Crown Sprite",
+    "base_name": "Crown",
+    "variant": "Cheat Master",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-crown-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Crown Sprite",
+    "base_name": "Crown",
+    "variant": "Loot Hacker",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-crown-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Crown Sprite",
+    "base_name": "Crown",
+    "variant": "Bounty Hunter",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-crown-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Crown Sprite",
+    "base_name": "Crown",
+    "variant": "Trick or Treat",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-crown-sprite.webp"
+  },
+  {
+    "name": "8-Bit Sprite",
+    "base_name": "8-Bit",
+    "variant": "Base",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/8-bit-sprite.webp"
+  },
+  {
+    "name": "Gold 8-Bit Sprite",
+    "base_name": "8-Bit",
+    "variant": "Gold",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-8-bit-sprite.webp"
+  },
+  {
+    "name": "Cheat Master 8-Bit Sprite",
+    "base_name": "8-Bit",
+    "variant": "Cheat Master",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-8-bit-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker 8-Bit Sprite",
+    "base_name": "8-Bit",
+    "variant": "Loot Hacker",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-8-bit-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter 8-Bit Sprite",
+    "base_name": "8-Bit",
+    "variant": "Bounty Hunter",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-8-bit-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat 8-Bit Sprite",
+    "base_name": "8-Bit",
+    "variant": "Trick or Treat",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-8-bit-sprite.webp"
+  },
+  {
+    "name": "Storm Scout Sprite",
+    "base_name": "Storm Scout",
+    "variant": "Base",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/storm-scout-sprite.webp"
+  },
+  {
+    "name": "Gold Storm Scout Sprite",
+    "base_name": "Storm Scout",
+    "variant": "Gold",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-storm-scout-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Storm Scout Sprite",
+    "base_name": "Storm Scout",
+    "variant": "Cheat Master",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-storm-scout-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Storm Scout Sprite",
+    "base_name": "Storm Scout",
+    "variant": "Loot Hacker",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-storm-scout-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Storm Scout Sprite",
+    "base_name": "Storm Scout",
+    "variant": "Bounty Hunter",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-storm-scout-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Storm Scout Sprite",
+    "base_name": "Storm Scout",
+    "variant": "Trick or Treat",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-storm-scout-sprite.webp"
+  },
+  {
+    "name": "Mega Man Sprite",
+    "base_name": "Mega Man",
+    "variant": "Base",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/mega-man-sprite.webp"
+  },
+  {
+    "name": "Overshield Sprite",
+    "base_name": "Overshield",
+    "variant": "Base",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/overshield-sprite.webp"
+  },
+  {
+    "name": "Gold Overshield Sprite",
+    "base_name": "Overshield",
+    "variant": "Gold",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-overshield-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Overshield Sprite",
+    "base_name": "Overshield",
+    "variant": "Cheat Master",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-overshield-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Overshield Sprite",
+    "base_name": "Overshield",
+    "variant": "Loot Hacker",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-overshield-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Overshield Sprite",
+    "base_name": "Overshield",
+    "variant": "Bounty Hunter",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-overshield-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Overshield Sprite",
+    "base_name": "Overshield",
+    "variant": "Trick or Treat",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-overshield-sprite.webp"
+  },
+  {
+    "name": "X-Ray Sprite",
+    "base_name": "X-Ray",
+    "variant": "Base",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/x-ray-sprite.webp"
+  },
+  {
+    "name": "Gold X-Ray Sprite",
+    "base_name": "X-Ray",
+    "variant": "Gold",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-x-ray-sprite.webp"
+  },
+  {
+    "name": "Cheat Master X-Ray Sprite",
+    "base_name": "X-Ray",
+    "variant": "Cheat Master",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-x-ray-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker X-Ray Sprite",
+    "base_name": "X-Ray",
+    "variant": "Loot Hacker",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-x-ray-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter X-Ray Sprite",
+    "base_name": "X-Ray",
+    "variant": "Bounty Hunter",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-x-ray-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat X-Ray Sprite",
+    "base_name": "X-Ray",
+    "variant": "Trick or Treat",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-x-ray-sprite.webp"
+  },
+  {
+    "name": "Onigiri Sprite",
+    "base_name": "Onigiri",
+    "variant": "Base",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/onigiri-sprite.webp"
+  },
+  {
+    "name": "Gold Onigiri Sprite",
+    "base_name": "Onigiri",
+    "variant": "Gold",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-onigiri-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Onigiri Sprite",
+    "base_name": "Onigiri",
+    "variant": "Cheat Master",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-onigiri-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Onigiri Sprite",
+    "base_name": "Onigiri",
+    "variant": "Loot Hacker",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-onigiri-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Onigiri Sprite",
+    "base_name": "Onigiri",
+    "variant": "Bounty Hunter",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-onigiri-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Onigiri Sprite",
+    "base_name": "Onigiri",
+    "variant": "Trick or Treat",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-onigiri-sprite.webp"
+  },
+  {
+    "name": "Blinky Sprite",
+    "base_name": "Blinky",
+    "variant": "Base",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/blinky-sprite.webp"
+  },
+  {
+    "name": "Gold Blinky Sprite",
+    "base_name": "Blinky",
+    "variant": "Gold",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-blinky-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Blinky Sprite",
+    "base_name": "Blinky",
+    "variant": "Cheat Master",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-blinky-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Blinky Sprite",
+    "base_name": "Blinky",
+    "variant": "Loot Hacker",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-blinky-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Blinky Sprite",
+    "base_name": "Blinky",
+    "variant": "Bounty Hunter",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-blinky-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Blinky Sprite",
+    "base_name": "Blinky",
+    "variant": "Trick or Treat",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-blinky-sprite.webp"
+  },
+  {
+    "name": "Crash Bandicoot Sprite",
+    "base_name": "Crash Bandicoot",
+    "variant": "Base",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/crash-bandicoot-sprite.webp"
+  },
+  {
+    "name": "Gold Crash Bandicoot Sprite",
+    "base_name": "Crash Bandicoot",
+    "variant": "Gold",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-crash-bandicoot-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Crash Bandicoot Sprite",
+    "base_name": "Crash Bandicoot",
+    "variant": "Cheat Master",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-crash-bandicoot-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Crash Bandicoot Sprite",
+    "base_name": "Crash Bandicoot",
+    "variant": "Loot Hacker",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-crash-bandicoot-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Crash Bandicoot Sprite",
+    "base_name": "Crash Bandicoot",
+    "variant": "Bounty Hunter",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-crash-bandicoot-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Crash Bandicoot Sprite",
+    "base_name": "Crash Bandicoot",
+    "variant": "Trick or Treat",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-crash-bandicoot-sprite.webp"
+  },
+  {
+    "name": "Pond Sprite",
+    "base_name": "Pond",
+    "variant": "Base",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/pond-sprite.webp"
+  },
+  {
+    "name": "Gold Pond Sprite",
+    "base_name": "Pond",
+    "variant": "Gold",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-pond-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Pond Sprite",
+    "base_name": "Pond",
+    "variant": "Cheat Master",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-pond-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Pond Sprite",
+    "base_name": "Pond",
+    "variant": "Loot Hacker",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-pond-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Pond Sprite",
+    "base_name": "Pond",
+    "variant": "Bounty Hunter",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-pond-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Pond Sprite",
+    "base_name": "Pond",
+    "variant": "Trick or Treat",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-pond-sprite.webp"
+  },
+  {
+    "name": "Morgana Sprite",
+    "base_name": "Morgana",
+    "variant": "Base",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/morgana-sprite.webp"
+  },
+  {
+    "name": "Gold Morgana Sprite",
+    "base_name": "Morgana",
+    "variant": "Gold",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-morgana-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Morgana Sprite",
+    "base_name": "Morgana",
+    "variant": "Cheat Master",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-morgana-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Morgana Sprite",
+    "base_name": "Morgana",
+    "variant": "Loot Hacker",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-morgana-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Morgana Sprite",
+    "base_name": "Morgana",
+    "variant": "Bounty Hunter",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-morgana-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Morgana Sprite",
+    "base_name": "Morgana",
+    "variant": "Trick or Treat",
+    "rarity": "Epic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-morgana-sprite.webp"
+  },
+  {
+    "name": "Birthday Sprite",
+    "base_name": "Birthday",
+    "variant": "Base",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/birthday-sprite.webp"
+  },
+  {
+    "name": "Gold Birthday Sprite",
+    "base_name": "Birthday",
+    "variant": "Gold",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-birthday-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Birthday Sprite",
+    "base_name": "Birthday",
+    "variant": "Cheat Master",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-birthday-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Birthday Sprite",
+    "base_name": "Birthday",
+    "variant": "Loot Hacker",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-birthday-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Birthday Sprite",
+    "base_name": "Birthday",
+    "variant": "Bounty Hunter",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-birthday-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Birthday Sprite",
+    "base_name": "Birthday",
+    "variant": "Trick or Treat",
+    "rarity": "Rare",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-birthday-sprite.webp"
+  },
+  {
+    "name": "Spooky Dash Sprite",
+    "base_name": "Spooky Dash",
+    "variant": "Base",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/spooky-dash-sprite.webp"
+  },
+  {
+    "name": "Gold Spooky Dash Sprite",
+    "base_name": "Spooky Dash",
+    "variant": "Gold",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-spooky-dash-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Spooky Dash Sprite",
+    "base_name": "Spooky Dash",
+    "variant": "Cheat Master",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-spooky-dash-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Spooky Dash Sprite",
+    "base_name": "Spooky Dash",
+    "variant": "Loot Hacker",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-spooky-dash-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Spooky Dash Sprite",
+    "base_name": "Spooky Dash",
+    "variant": "Bounty Hunter",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-spooky-dash-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Spooky Dash Sprite",
+    "base_name": "Spooky Dash",
+    "variant": "Trick or Treat",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-spooky-dash-sprite.webp"
+  },
+  {
+    "name": "Quack Spooky Dash Sprite",
+    "base_name": "Spooky Dash",
+    "variant": "Quack",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/quack-spooky-dash-sprite.webp"
+  },
+  {
+    "name": "Vampire Sprite",
+    "base_name": "Vampire",
+    "variant": "Base",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/vampire-sprite.webp"
+  },
+  {
+    "name": "Gold Vampire Sprite",
+    "base_name": "Vampire",
+    "variant": "Gold",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-vampire-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Vampire Sprite",
+    "base_name": "Vampire",
+    "variant": "Cheat Master",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-vampire-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Vampire Sprite",
+    "base_name": "Vampire",
+    "variant": "Loot Hacker",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-vampire-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Vampire Sprite",
+    "base_name": "Vampire",
+    "variant": "Bounty Hunter",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-vampire-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Vampire Sprite",
+    "base_name": "Vampire",
+    "variant": "Trick or Treat",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-vampire-sprite.webp"
+  },
+  {
+    "name": "The Deer Sprite",
+    "base_name": "The Deer",
+    "variant": "Base",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/the-deer-sprite.webp"
+  },
+  {
+    "name": "Gold The Deer Sprite",
+    "base_name": "The Deer",
+    "variant": "Gold",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-the-deer-sprite.webp"
+  },
+  {
+    "name": "Cheat Master The Deer Sprite",
+    "base_name": "The Deer",
+    "variant": "Cheat Master",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-the-deer-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker The Deer Sprite",
+    "base_name": "The Deer",
+    "variant": "Loot Hacker",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-the-deer-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter The Deer Sprite",
+    "base_name": "The Deer",
+    "variant": "Bounty Hunter",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-the-deer-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat The Deer Sprite",
+    "base_name": "The Deer",
+    "variant": "Trick or Treat",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-the-deer-sprite.webp"
+  },
+  {
+    "name": "Dumpster Dive Sprite",
+    "base_name": "Dumpster Dive",
+    "variant": "Base",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/dumpster-dive-sprite.webp"
+  },
+  {
+    "name": "Gold Dumpster Dive Sprite",
+    "base_name": "Dumpster Dive",
+    "variant": "Gold",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-dumpster-dive-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Dumpster Dive Sprite",
+    "base_name": "Dumpster Dive",
+    "variant": "Cheat Master",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-dumpster-dive-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Dumpster Dive Sprite",
+    "base_name": "Dumpster Dive",
+    "variant": "Loot Hacker",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-dumpster-dive-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Dumpster Dive Sprite",
+    "base_name": "Dumpster Dive",
+    "variant": "Bounty Hunter",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-dumpster-dive-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Dumpster Dive Sprite",
+    "base_name": "Dumpster Dive",
+    "variant": "Trick or Treat",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-dumpster-dive-sprite.webp"
+  },
+  {
+    "name": "Honey Sprite",
+    "base_name": "Honey",
+    "variant": "Base",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/honey-sprite.webp"
+  },
+  {
+    "name": "Gold Honey Sprite",
+    "base_name": "Honey",
+    "variant": "Gold",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-honey-sprite.webp"
+  },
+  {
+    "name": "Cheat Master Honey Sprite",
+    "base_name": "Honey",
+    "variant": "Cheat Master",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-honey-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker Honey Sprite",
+    "base_name": "Honey",
+    "variant": "Loot Hacker",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-honey-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter Honey Sprite",
+    "base_name": "Honey",
+    "variant": "Bounty Hunter",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-honey-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat Honey Sprite",
+    "base_name": "Honey",
+    "variant": "Trick or Treat",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-honey-sprite.webp"
+  },
+  {
+    "name": "One Wish Willow Sprite",
+    "base_name": "One Wish Willow",
+    "variant": "Base",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/one-wish-willow-sprite.webp"
+  },
+  {
+    "name": "Gold One Wish Willow Sprite",
+    "base_name": "One Wish Willow",
+    "variant": "Gold",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/gold-one-wish-willow-sprite.webp"
+  },
+  {
+    "name": "Cheat Master One Wish Willow Sprite",
+    "base_name": "One Wish Willow",
+    "variant": "Cheat Master",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cheat-master-one-wish-willow-sprite.webp"
+  },
+  {
+    "name": "Loot Hacker One Wish Willow Sprite",
+    "base_name": "One Wish Willow",
+    "variant": "Loot Hacker",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/loot-hacker-one-wish-willow-sprite.webp"
+  },
+  {
+    "name": "Bounty Hunter One Wish Willow Sprite",
+    "base_name": "One Wish Willow",
+    "variant": "Bounty Hunter",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/bounty-hunter-one-wish-willow-sprite.webp"
+  },
+  {
+    "name": "Trick or Treat One Wish Willow Sprite",
+    "base_name": "One Wish Willow",
+    "variant": "Trick or Treat",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7s4"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/trick-or-treat-one-wish-willow-sprite.webp"
+  },
+  {
+    "name": "Halfpeel’d Sprite",
+    "base_name": "Halfpeel’d",
+    "variant": "Base",
+    "rarity": "Rare",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/halfpeeld-sprite.webp"
+  },
+  {
+    "name": "Fortune Halfpeel’d Sprite",
+    "base_name": "Halfpeel’d",
+    "variant": "Fortune",
+    "rarity": "Rare",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/fortune-halfpeeld-sprite.webp"
+  },
+  {
+    "name": "Cursed Halfpeel’d Sprite",
+    "base_name": "Halfpeel’d",
+    "variant": "Cursed",
+    "rarity": "Rare",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cursed-halfpeeld-sprite.webp"
+  },
+  {
+    "name": "Gold Halfpeel’d Sprite",
+    "base_name": "Halfpeel’d",
+    "variant": "Gold",
+    "rarity": "Rare",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet"
+  },
+  {
+    "name": "Re-Pete Sprite",
+    "base_name": "Re-Pete",
+    "variant": "Base",
+    "rarity": "Rare",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/re-pete-sprite.webp"
+  },
+  {
+    "name": "Fortune Re-Pete Sprite",
+    "base_name": "Re-Pete",
+    "variant": "Fortune",
+    "rarity": "Rare",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/fortune-re-pete-sprite.webp"
+  },
+  {
+    "name": "Cursed Re-Pete Sprite",
+    "base_name": "Re-Pete",
+    "variant": "Cursed",
+    "rarity": "Rare",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cursed-re-pete-sprite.webp"
+  },
+  {
+    "name": "Gold Re-Pete Sprite",
+    "base_name": "Re-Pete",
+    "variant": "Gold",
+    "rarity": "Rare",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet"
+  },
+  {
+    "name": "Barry O’Fish Sprite",
+    "base_name": "Barry O’Fish",
+    "variant": "Base",
+    "rarity": "Rare",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/barry-ofish-sprite.webp"
+  },
+  {
+    "name": "Fortune Barry O’Fish Sprite",
+    "base_name": "Barry O’Fish",
+    "variant": "Fortune",
+    "rarity": "Rare",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/fortune-barry-ofish-sprite.webp"
+  },
+  {
+    "name": "Cursed Barry O’Fish Sprite",
+    "base_name": "Barry O’Fish",
+    "variant": "Cursed",
+    "rarity": "Rare",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cursed-barry-ofish-sprite.webp"
+  },
+  {
+    "name": "Gold Barry O’Fish Sprite",
+    "base_name": "Barry O’Fish",
+    "variant": "Gold",
+    "rarity": "Rare",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet"
+  },
+  {
+    "name": "Wayfinder Sprite",
+    "base_name": "Wayfinder",
+    "variant": "Base",
+    "rarity": "Rare",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/wayfinder-sprite.webp"
+  },
+  {
+    "name": "Fortune Wayfinder Sprite",
+    "base_name": "Wayfinder",
+    "variant": "Fortune",
+    "rarity": "Rare",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/fortune-wayfinder-sprite.webp"
+  },
+  {
+    "name": "Cursed Wayfinder Sprite",
+    "base_name": "Wayfinder",
+    "variant": "Cursed",
+    "rarity": "Rare",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cursed-wayfinder-sprite.webp"
+  },
+  {
+    "name": "Gold Wayfinder Sprite",
+    "base_name": "Wayfinder",
+    "variant": "Gold",
+    "rarity": "Rare",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet"
+  },
+  {
+    "name": "Chester Sprite",
+    "base_name": "Chester",
+    "variant": "Base",
+    "rarity": "Epic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/chester-sprite.webp"
+  },
+  {
+    "name": "Fortune Chester Sprite",
+    "base_name": "Chester",
+    "variant": "Fortune",
+    "rarity": "Epic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/fortune-chester-sprite.webp"
+  },
+  {
+    "name": "Cursed Chester Sprite",
+    "base_name": "Chester",
+    "variant": "Cursed",
+    "rarity": "Epic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cursed-chester-sprite.webp"
+  },
+  {
+    "name": "Gold Chester Sprite",
+    "base_name": "Chester",
+    "variant": "Gold",
+    "rarity": "Epic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet"
+  },
+  {
+    "name": "Kelper Sprite",
+    "base_name": "Kelper",
+    "variant": "Base",
+    "rarity": "Epic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/kelper-sprite.webp"
+  },
+  {
+    "name": "Fortune Kelper Sprite",
+    "base_name": "Kelper",
+    "variant": "Fortune",
+    "rarity": "Epic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/fortune-kelper-sprite.webp"
+  },
+  {
+    "name": "Cursed Kelper Sprite",
+    "base_name": "Kelper",
+    "variant": "Cursed",
+    "rarity": "Epic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cursed-kelper-sprite.webp"
+  },
+  {
+    "name": "Gold Kelper Sprite",
+    "base_name": "Kelper",
+    "variant": "Gold",
+    "rarity": "Epic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet"
+  },
+  {
+    "name": "Exmarks Sprite",
+    "base_name": "Exmarks",
+    "variant": "Base",
+    "rarity": "Epic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/exmarks-sprite.webp"
+  },
+  {
+    "name": "Fortune Exmarks Sprite",
+    "base_name": "Exmarks",
+    "variant": "Fortune",
+    "rarity": "Epic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/fortune-exmarks-sprite.webp"
+  },
+  {
+    "name": "Cursed Exmarks Sprite",
+    "base_name": "Exmarks",
+    "variant": "Cursed",
+    "rarity": "Epic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cursed-exmarks-sprite.webp"
+  },
+  {
+    "name": "Gold Exmarks Sprite",
+    "base_name": "Exmarks",
+    "variant": "Gold",
+    "rarity": "Epic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet"
+  },
+  {
+    "name": "Lil’ Squibbly Sprite",
+    "base_name": "Lil’ Squibbly",
+    "variant": "Base",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/lil-squibbly-sprite.webp"
+  },
+  {
+    "name": "Fortune Lil’ Squibbly Sprite",
+    "base_name": "Lil’ Squibbly",
+    "variant": "Fortune",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/fortune-lil-squibbly-sprite.webp"
+  },
+  {
+    "name": "Cursed Lil’ Squibbly Sprite",
+    "base_name": "Lil’ Squibbly",
+    "variant": "Cursed",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cursed-lil-squibbly-sprite.webp"
+  },
+  {
+    "name": "Gold Lil’ Squibbly Sprite",
+    "base_name": "Lil’ Squibbly",
+    "variant": "Gold",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet"
+  },
+  {
+    "name": "Squiplash Sprite",
+    "base_name": "Squiplash",
+    "variant": "Base",
+    "rarity": "Epic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/squiplash-sprite.webp"
+  },
+  {
+    "name": "Fortune Squiplash Sprite",
+    "base_name": "Squiplash",
+    "variant": "Fortune",
+    "rarity": "Epic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/fortune-squiplash-sprite.webp"
+  },
+  {
+    "name": "Cursed Squiplash Sprite",
+    "base_name": "Squiplash",
+    "variant": "Cursed",
+    "rarity": "Epic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cursed-squiplash-sprite.webp"
+  },
+  {
+    "name": "Gold Squiplash Sprite",
+    "base_name": "Squiplash",
+    "variant": "Gold",
+    "rarity": "Epic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet"
+  },
+  {
+    "name": "Lil’ Flacko Sprite",
+    "base_name": "Lil’ Flacko",
+    "variant": "Base",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/lil-flacko-sprite.webp"
+  },
+  {
+    "name": "Fortune Lil’ Flacko Sprite",
+    "base_name": "Lil’ Flacko",
+    "variant": "Fortune",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/fortune-lil-flacko-sprite.webp"
+  },
+  {
+    "name": "Cursed Lil’ Flacko Sprite",
+    "base_name": "Lil’ Flacko",
+    "variant": "Cursed",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cursed-lil-flacko-sprite.webp"
+  },
+  {
+    "name": "Gold Lil’ Flacko Sprite",
+    "base_name": "Lil’ Flacko",
+    "variant": "Gold",
+    "rarity": "Legendary",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet"
+  },
+  {
+    "name": "Lil’ Uzi Vert Jr. Sprite",
+    "base_name": "Lil’ Uzi Vert Jr.",
+    "variant": "Base",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/lil-uzi-vert-jr-sprite.webp"
+  },
+  {
+    "name": "Fortune Lil’ Uzi Vert Jr. Sprite",
+    "base_name": "Lil’ Uzi Vert Jr.",
+    "variant": "Fortune",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/fortune-lil-uzi-vert-jr-sprite.webp"
+  },
+  {
+    "name": "Cursed Lil’ Uzi Vert Jr. Sprite",
+    "base_name": "Lil’ Uzi Vert Jr.",
+    "variant": "Cursed",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cursed-lil-uzi-vert-jr-sprite.webp"
+  },
+  {
+    "name": "Gold Lil’ Uzi Vert Jr. Sprite",
+    "base_name": "Lil’ Uzi Vert Jr.",
+    "variant": "Gold",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet"
+  },
+  {
+    "name": "Plundarrgh Sprite",
+    "base_name": "Plundarrgh",
+    "variant": "Base",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/plundarrgh-sprite.webp"
+  },
+  {
+    "name": "Fortune Plundarrgh Sprite",
+    "base_name": "Plundarrgh",
+    "variant": "Fortune",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/fortune-plundarrgh-sprite.webp"
+  },
+  {
+    "name": "Cursed Plundarrgh Sprite",
+    "base_name": "Plundarrgh",
+    "variant": "Cursed",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cursed-plundarrgh-sprite.webp"
+  },
+  {
+    "name": "Gold Plundarrgh Sprite",
+    "base_name": "Plundarrgh",
+    "variant": "Gold",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet"
+  },
+  {
+    "name": "Transponder Snail Sprite",
+    "base_name": "Transponder Snail",
+    "variant": "Base",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/transponder-snail-sprite.webp"
+  },
+  {
+    "name": "Sweet Dreams Sprite",
+    "base_name": "Sweet Dreams",
+    "variant": "Base",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/sweet-dreams-sprite.webp"
+  },
+  {
+    "name": "Mini Miku Sprite",
+    "base_name": "Mini Miku",
+    "variant": "Base",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/mini-miku-sprite.webp"
+  },
+  {
+    "name": "Fortune Mini Miku Sprite",
+    "base_name": "Mini Miku",
+    "variant": "Fortune",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/fortune-mini-miku-sprite.webp"
+  },
+  {
+    "name": "Cursed Mini Miku Sprite",
+    "base_name": "Mini Miku",
+    "variant": "Cursed",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cursed-mini-miku-sprite.webp"
+  },
+  {
+    "name": "Gold Mini Miku Sprite",
+    "base_name": "Mini Miku",
+    "variant": "Gold",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet"
+  },
+  {
+    "name": "Sir Oscar the Second Sprite",
+    "base_name": "Sir Oscar the Second",
+    "variant": "Base",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet"
+  },
+  {
+    "name": "Fortune Sir Oscar the Second Sprite",
+    "base_name": "Sir Oscar the Second",
+    "variant": "Fortune",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet"
+  },
+  {
+    "name": "Cursed Sir Oscar the Second Sprite",
+    "base_name": "Sir Oscar the Second",
+    "variant": "Cursed",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet"
+  },
+  {
+    "name": "Gold Sir Oscar the Second Sprite",
+    "base_name": "Sir Oscar the Second",
+    "variant": "Gold",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet"
+  },
+  {
+    "name": "Zee Sprite",
+    "base_name": "Zee",
+    "variant": "Base",
+    "rarity": "Mythic",
+    "seasons": [
+      "c7-mini"
+    ],
+    "added": "2026-12-08",
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/zee-sprite.webp"
   },
   {
     "name": "Nox",
     "base_name": "Nox",
     "variant": "Base",
     "rarity": "Legendary",
-    "season": "Fortnite Infinite Season 1",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/nox.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/nox.webp",
+    "seasons": [
+      "c8s1"
+    ]
   },
   {
     "name": "Nox (Out of Time)",
     "base_name": "Nox",
     "variant": "Out of Time",
     "rarity": "Legendary",
-    "season": "Fortnite Infinite Season 1",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/nox-out-of-time.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/nox-out-of-time.webp",
+    "seasons": [
+      "c8s1"
+    ]
   },
   {
     "name": "Infinite Nox",
     "base_name": "Nox",
     "variant": "Infinite",
     "rarity": "Legendary",
-    "season": "Fortnite Infinite Season 1",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/infinite-nox.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/infinite-nox.webp",
+    "seasons": [
+      "c8s1"
+    ]
   },
   {
     "name": "Specks",
     "base_name": "Specks",
     "variant": "Base",
     "rarity": "Rare",
-    "season": "Fortnite Infinite Season 1",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/specks.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/specks.webp",
+    "seasons": [
+      "c8s1"
+    ]
   },
   {
     "name": "Infinite Specks",
     "base_name": "Specks",
     "variant": "Infinite",
     "rarity": "Rare",
-    "season": "Fortnite Infinite Season 1",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/infinite-specks.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/infinite-specks.webp",
+    "seasons": [
+      "c8s1"
+    ]
   },
   {
     "name": "Stitchup",
     "base_name": "Stitchup",
     "variant": "Base",
     "rarity": "Rare",
-    "season": "Fortnite Infinite Season 1",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/stitchup.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/stitchup.webp",
+    "seasons": [
+      "c8s1"
+    ]
   },
   {
     "name": "Infinite Stitchup",
     "base_name": "Stitchup",
     "variant": "Infinite",
     "rarity": "Rare",
-    "season": "Fortnite Infinite Season 1",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/infinite-stitchup.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/infinite-stitchup.webp",
+    "seasons": [
+      "c8s1"
+    ]
   },
   {
     "name": "Fixem",
     "base_name": "Fixem",
     "variant": "Base",
     "rarity": "Rare",
-    "season": "Fortnite Infinite Season 1",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/fixem.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/fixem.webp",
+    "seasons": [
+      "c8s1"
+    ]
   },
   {
     "name": "Infinite Fixem",
     "base_name": "Fixem",
     "variant": "Infinite",
     "rarity": "Rare",
-    "season": "Fortnite Infinite Season 1",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/infinite-fixem.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/infinite-fixem.webp",
+    "seasons": [
+      "c8s1"
+    ]
   },
   {
     "name": "Burdie",
     "base_name": "Burdie",
     "variant": "Base",
     "rarity": "Epic",
-    "season": "Fortnite Infinite Season 1",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/burdie.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/burdie.webp",
+    "seasons": [
+      "c8s1"
+    ]
   },
   {
     "name": "Infinite Burdie",
     "base_name": "Burdie",
     "variant": "Infinite",
     "rarity": "Epic",
-    "season": "Fortnite Infinite Season 1",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/infinite-burdie.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/infinite-burdie.webp",
+    "seasons": [
+      "c8s1"
+    ]
   },
   {
     "name": "Maddival",
     "base_name": "Maddival",
     "variant": "Base",
     "rarity": "Epic",
-    "season": "Fortnite Infinite Season 1",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/maddival.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/maddival.webp",
+    "seasons": [
+      "c8s1"
+    ]
   },
   {
     "name": "Infinite Maddival",
     "base_name": "Maddival",
     "variant": "Infinite",
     "rarity": "Epic",
-    "season": "Fortnite Infinite Season 1",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/infinite-maddival.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/infinite-maddival.webp",
+    "seasons": [
+      "c8s1"
+    ]
   },
   {
     "name": "Durrry",
     "base_name": "Durrry",
     "variant": "Base",
     "rarity": "Epic",
-    "season": "Fortnite Infinite Season 1",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/durrry.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/durrry.webp",
+    "seasons": [
+      "c8s1"
+    ]
   },
   {
     "name": "Infinite Durrry",
     "base_name": "Durrry",
     "variant": "Infinite",
     "rarity": "Epic",
-    "season": "Fortnite Infinite Season 1",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/infinite-durrry.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/infinite-durrry.webp",
+    "seasons": [
+      "c8s1"
+    ]
   },
   {
     "name": "Cammo",
     "base_name": "Cammo",
     "variant": "Base",
     "rarity": "Legendary",
-    "season": "Fortnite Infinite Season 1",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/cammo.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/cammo.webp",
+    "seasons": [
+      "c8s1"
+    ]
   },
   {
     "name": "Infinite Cammo",
     "base_name": "Cammo",
     "variant": "Infinite",
     "rarity": "Legendary",
-    "season": "Fortnite Infinite Season 1",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/infinite-cammo.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/infinite-cammo.webp",
+    "seasons": [
+      "c8s1"
+    ]
   },
   {
     "name": "Dirk",
     "base_name": "Dirk",
     "variant": "Base",
     "rarity": "Legendary",
-    "season": "Fortnite Infinite Season 1",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/dirk.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/dirk.webp",
+    "seasons": [
+      "c8s1"
+    ]
   },
   {
     "name": "Infinite Dirk",
     "base_name": "Dirk",
     "variant": "Infinite",
     "rarity": "Legendary",
-    "season": "Fortnite Infinite Season 1",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/infinite-dirk.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/infinite-dirk.webp",
+    "seasons": [
+      "c8s1"
+    ]
   },
   {
     "name": "Fin",
     "base_name": "Fin",
     "variant": "Base",
     "rarity": "Mythic",
-    "season": "Fortnite Infinite Season 1",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/fin.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/fin.webp",
+    "seasons": [
+      "c8s1"
+    ]
   },
   {
     "name": "Infinite Fin",
     "base_name": "Fin",
     "variant": "Infinite",
     "rarity": "Mythic",
-    "season": "Fortnite Infinite Season 1",
     "added": "2026-12-08",
-    "source": "original spreadsheet",
-    "image_url": "/sprite-images/infinite-fin.webp"
+    "source": "squad spreadsheet",
+    "image_url": "/sprite-images/infinite-fin.webp",
+    "seasons": [
+      "c8s1"
+    ]
   }
 ]

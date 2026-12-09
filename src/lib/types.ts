@@ -22,6 +22,20 @@ export type Slot = {
   claimed_at: string | null;
 };
 
+export type Season = {
+  id: string;
+  name: string;
+  short: string | null;
+  sort: number;
+  is_current: boolean;
+};
+
+export type SpriteSeason = {
+  sprite_id: number;
+  season_id: string;
+  position: number | null;
+};
+
 export type Ownership = {
   user_id: string;
   sprite_id: number;

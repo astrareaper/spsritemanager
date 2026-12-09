@@ -1,17 +1,17 @@
 name: Sync sprite catalog
 
-# Loads catalog/sprites.json into Supabase whenever it changes on main.
+# Loads the catalog (seasons, sprites, spreadsheet ownership) into Supabase whenever it changes on main.
 # Needs two repository secrets: SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY.
 
 on:
   push:
     branches: [main]
     paths:
-      - "catalog/sprites.json"
+      - "catalog/**"
       - "scripts/catalog.mjs"
   pull_request:
     paths:
-      - "catalog/sprites.json"
+      - "catalog/**"
   workflow_dispatch:
 
 jobs:

@@ -2,6 +2,7 @@
 
 import { useMemo } from "react";
 import { useSquad, type Member } from "@/components/squad-provider";
+import { useSeason } from "@/components/season-context";
 import { Avatar } from "@/components/avatar";
 import { SpriteArt } from "@/components/sprite-art";
 import { spriteLabel, type Sprite } from "@/lib/types";
@@ -56,7 +57,8 @@ function TeammateBlock({
 }
 
 export default function TradesPage() {
-  const { me, members, sprites, spritesByUser, ownersBySprite } = useSquad();
+  const { me, members, spritesByUser, ownersBySprite } = useSquad();
+  const { visibleSprites: sprites, selectedSeason } = useSeason();
   const teammates = useMemo(() => members.filter((m) => m.id !== me.id), [members, me.id]);
 
   const { canGet, canGive, nobody } = useMemo(() => {
@@ -79,7 +81,9 @@ export default function TradesPage() {
     <div className="flex flex-col gap-10">
       <section className="flex flex-col gap-4">
         <div>
-          <h1 className="font-display text-3xl">Trades</h1>
+          <h1 className="font-display text-3xl">
+            Trades{selectedSeason ? <span className="text-slate-400"> · {selectedSeason.name}</span> : null}
+          </h1>
           <p className="text-sm text-slate-400">
             {totalGet > 0
               ? `Your squad can pass you ${totalGet} sprite${totalGet === 1 ? "" : "s"} you're missing.`
