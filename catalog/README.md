@@ -6,6 +6,8 @@ seasons and updates names and rarity, but it **never deletes** a sprite, a seaso
 
 - `seasons.json`: the seasons (`id`, `name`, `short`, `sort` where higher = newer, and exactly one `is_current: true`).
 - `sprites.json`: every sprite, with the season ids it appears in.
+- `families.json`: each sprite family's ability, shown in the app's Library: `{ "Water": { "ability": "…", "source": "https://…" } }`.
+- `variants.json`: what each variant or finish adds on top: `{ "Gold": { "effect": "…", "source": "https://…" } }`.
 - `legacy-ownership.json`: who owned what in the old spreadsheet. It's a one-time backfill: each
   (player, sprite) pair is only ever applied once, so unregistering in the app sticks.
 
@@ -31,6 +33,16 @@ seasons and updates names and rarity, but it **never deletes** a sprite, a seaso
 ```
 
 `base_name` + `variant` together identify a sprite and must be unique.
+
+## Library descriptions
+
+Every `base_name` in `sprites.json` needs an entry in `families.json`, and every `variant` used needs one in
+`variants.json`. The validator fails without them. When adding a new family or variant:
+
+- Write the ability or effect in **your own words**: one short, plain sentence about what it does in a match
+  (e.g. "You turn cloaked for a moment every time you reload."). Don't copy a guide's wording.
+- Add a `source` link to a page that confirms it.
+- If sources disagree, prefer the one written after release and from an official Epic source or patch notes.
 
 ## Naming rules (match the in-game English names)
 

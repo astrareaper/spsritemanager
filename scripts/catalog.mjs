@@ -9,6 +9,8 @@
  *   catalog/seasons.json            seasons (id, name, short, sort, is_current)
  *   catalog/sprites.json            every sprite, with the seasons it appears in
  *   catalog/legacy-ownership.json   who owned what in the old spreadsheet (one-time backfill)
+ *   catalog/families.json           each sprite family's ability (shown in the app's Library)
+ *   catalog/variants.json           what each variant/finish adds (shown in the Library)
  *
  * --sync needs SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY in the environment.
  * Sync never deletes anything. It adds/updates seasons and sprites, adds sprites to
@@ -39,8 +41,10 @@ function fail(errors) {
 }
 
 // ---------------------------------------------------------------- load
-let seasons, entries, legacy;
+let seasons, entries, legacy, families, variantInfo;
 try {
+  families = read("families.json");
+  variantInfo = read("variants.json");
   seasons = read("seasons.json");
   entries = read("sprites.json");
   legacy = existsSync(join(root, "catalog", "legacy-ownership.json")) ? read("legacy-ownership.json") : [];
@@ -91,6 +95,16 @@ entries.forEach((s, i) => {
   if (seenName.has(s.name)) errors.push(`${at}: duplicate name`);
   seenName.add(s.name);
 });
+
+// Every family and variant used needs a Library description
+const describe = (obj, key, field, label) => {
+  const d = obj[key];
+  if (!d) return errors.push(`${label} "${key}" has no entry (add it with a "${field}" description and a "source" link)`);
+  if (typeof d[field] !== "string" || d[field].trim().length < 8) errors.push(`${label} "${key}": "${field}" must be a sentence`);
+  if (d.source != null && !/^https:\/\//.test(d.source)) errors.push(`${label} "${key}": "source" must be an https link`);
+};
+for (const fam of new Set(entries.map((s) => s.base_name))) describe(families, fam, "ability", "families.json: family");
+for (const v of VARIANTS) if (entries.some((s) => s.variant === v)) describe(variantInfo, v, "effect", "variants.json: variant");
 
 legacy.forEach((o, i) => {
   if (!PLAYERS.includes(o?.player)) errors.push(`legacy ownership ${i + 1}: unknown player "${o?.player}"`);

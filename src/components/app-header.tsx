@@ -11,6 +11,7 @@ import { useSeason } from "./season-context";
 
 const TABS = [
   { href: "/", label: "Collection", short: "Sprites" },
+  { href: "/library", label: "Library", short: "Library" },
   { href: "/trades", label: "Trades", short: "Trades" },
   { href: "/squad", label: "Squad", short: "Squad" },
   { href: "/achievements", label: "Achievements", short: "Medals" },

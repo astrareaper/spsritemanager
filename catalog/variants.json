@@ -1,0 +1,69 @@
+{
+  "Base": {
+    "effect": "The standard version: just the family's own ability."
+  },
+  "Gold": {
+    "effect": "Extra XP from eliminations (3x in Treasure Hunters).",
+    "source": "https://allthings.how/fortnite-season-4-every-new-sprite-in-the-v42-10-update/"
+  },
+  "Gummy": {
+    "effect": "10% more Sprite Dust when you extract.",
+    "source": "https://techwiser.com/fortnite-sprites-tracker/"
+  },
+  "Galaxy": {
+    "effect": "Extra ammo whenever you pick ammo up.",
+    "source": "https://dev.igeeksblog.com/?p=776550"
+  },
+  "Holofoil": {
+    "effect": "Raises your whole squad's chance of finding rare sprite variants in chests.",
+    "source": "https://www.playerauctions.com/fortnite-guide/tips-guides/all-sprites-and-how-they-work/"
+  },
+  "Quack": {
+    "effect": "Whenever it earns XP, the other sprites you carry get half that XP too.",
+    "source": "https://allthings.how/?p=91951"
+  },
+  "Gem": {
+    "effect": "Takes 30% off fall damage.",
+    "source": "https://www.igeeksblog.com/gem-sprites-fortnite-locations-powers/"
+  },
+  "Cube": {
+    "effect": "Gives you Overdrive while you're in the storm.",
+    "source": "https://www.igeeksblog.com/fortnite-sprites-types-variants-explained/"
+  },
+  "Cheat Master": {
+    "effect": "Any button counts as correct when you enter a Cheat Code.",
+    "source": "https://allthings.how/?p=120021"
+  },
+  "Loot Hacker": {
+    "effect": "1.2x better odds on your Loot Hacks when you search chests.",
+    "source": "https://games.gg/fortnite/guides/fortnite-loot-hacker-sprites/"
+  },
+  "Bounty Hunter": {
+    "effect": "Eliminations can drop sprites, but it only earns XP from eliminations.",
+    "source": "https://beebom.com/how-to-get-the-deer-sprite-in-fortnite/"
+  },
+  "Trick or Treat": {
+    "effect": "Chests, containers and pumpkins can give candy.",
+    "source": "https://www.destructoid.com/all-fortnite-fortnitemares-sprites-abilities-and-how-to-get-them/"
+  },
+  "Fortune": {
+    "effect": "Reveals chests near you.",
+    "source": "https://esports.gg/guides/fortnite/all-new-sprites-fortnite-treasure-hunters/"
+  },
+  "Cursed": {
+    "effect": "Better chance of rare sprite variants, but water hurts you.",
+    "source": "https://esports.gg/guides/fortnite/all-new-sprites-fortnite-treasure-hunters/"
+  },
+  "Infinite": {
+    "effect": "Passively earns Sprite Dust every few seconds inside Infinite POIs.",
+    "source": "https://beebom.com/fortnite-infinite-season-1-new-sprites/"
+  },
+  "Unvaulted": {
+    "effect": "Earns Sprite XP 10% faster (returning sprites).",
+    "source": "https://insider-gaming.com/all-sprites-fortnite-infinite-season-1/"
+  },
+  "Out of Time": {
+    "effect": "Commemorative finish from the Out of Time live event; also earns Sprite Dust inside Infinite POIs.",
+    "source": "https://games.gg/fortnite/guides/how-to-get-nox-sprite-in-fortnite-infinite/"
+  }
+}

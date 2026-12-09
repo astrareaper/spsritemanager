@@ -1249,7 +1249,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/batman-sprite.webp"
+    "image_url": "/sprite-images/batman-sprite.webp",
+    "rarity": "Mythic"
   },
   {
     "name": "Gold Batman Sprite",
@@ -1260,7 +1261,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/gold-batman-sprite.webp"
+    "image_url": "/sprite-images/gold-batman-sprite.webp",
+    "rarity": "Mythic"
   },
   {
     "name": "Gummy Batman Sprite",
@@ -1271,7 +1273,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/gummy-batman-sprite.webp"
+    "image_url": "/sprite-images/gummy-batman-sprite.webp",
+    "rarity": "Mythic"
   },
   {
     "name": "Galaxy Batman Sprite",
@@ -1282,7 +1285,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/galaxy-batman-sprite.webp"
+    "image_url": "/sprite-images/galaxy-batman-sprite.webp",
+    "rarity": "Mythic"
   },
   {
     "name": "Holofoil Batman Sprite",
@@ -1293,7 +1297,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/holofoil-batman-sprite.webp"
+    "image_url": "/sprite-images/holofoil-batman-sprite.webp",
+    "rarity": "Mythic"
   },
   {
     "name": "Cube Batman Sprite",
@@ -1304,7 +1309,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/cube-batman-sprite.webp"
+    "image_url": "/sprite-images/cube-batman-sprite.webp",
+    "rarity": "Mythic"
   },
   {
     "name": "Llama Sprite",
@@ -1315,7 +1321,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/llama-sprite.webp"
+    "image_url": "/sprite-images/llama-sprite.webp",
+    "rarity": "Legendary"
   },
   {
     "name": "Gold Llama Sprite",
@@ -1326,7 +1333,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/gold-llama-sprite.webp"
+    "image_url": "/sprite-images/gold-llama-sprite.webp",
+    "rarity": "Legendary"
   },
   {
     "name": "Gummy Llama Sprite",
@@ -1337,7 +1345,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/gummy-llama-sprite.webp"
+    "image_url": "/sprite-images/gummy-llama-sprite.webp",
+    "rarity": "Legendary"
   },
   {
     "name": "Galaxy Llama Sprite",
@@ -1348,7 +1357,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/galaxy-llama-sprite.webp"
+    "image_url": "/sprite-images/galaxy-llama-sprite.webp",
+    "rarity": "Legendary"
   },
   {
     "name": "Gem Llama Sprite",
@@ -1359,7 +1369,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/gem-llama-sprite.webp"
+    "image_url": "/sprite-images/gem-llama-sprite.webp",
+    "rarity": "Legendary"
   },
   {
     "name": "Vini Jr. Sprite",
@@ -1370,7 +1381,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/vini-jr-sprite.webp"
+    "image_url": "/sprite-images/vini-jr-sprite.webp",
+    "rarity": "Mythic"
   },
   {
     "name": "Pollo Sprite",
@@ -1381,7 +1393,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/pollo-sprite.webp"
+    "image_url": "/sprite-images/pollo-sprite.webp",
+    "rarity": "Mythic"
   },
   {
     "name": "John Wick Sprite",
@@ -1392,7 +1405,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/john-wick-sprite.webp"
+    "image_url": "/sprite-images/john-wick-sprite.webp",
+    "rarity": "Mythic"
   },
   {
     "name": "Ironmouse Sprite",
@@ -1403,7 +1417,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/ironmouse-sprite.webp"
+    "image_url": "/sprite-images/ironmouse-sprite.webp",
+    "rarity": "Mythic"
   },
   {
     "name": "Jackrabbit Sprite",
@@ -1414,7 +1429,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/jackrabbit-sprite.webp"
+    "image_url": "/sprite-images/jackrabbit-sprite.webp",
+    "rarity": "Legendary"
   },
   {
     "name": "Gold Jackrabbit Sprite",
@@ -1425,7 +1441,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/gold-jackrabbit-sprite.webp"
+    "image_url": "/sprite-images/gold-jackrabbit-sprite.webp",
+    "rarity": "Legendary"
   },
   {
     "name": "Cheat Master Jackrabbit Sprite",
@@ -1436,7 +1453,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/cheat-master-jackrabbit-sprite.webp"
+    "image_url": "/sprite-images/cheat-master-jackrabbit-sprite.webp",
+    "rarity": "Legendary"
   },
   {
     "name": "Loot Hacker Jackrabbit Sprite",
@@ -1447,7 +1465,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/loot-hacker-jackrabbit-sprite.webp"
+    "image_url": "/sprite-images/loot-hacker-jackrabbit-sprite.webp",
+    "rarity": "Legendary"
   },
   {
     "name": "Bounty Hunter Jackrabbit Sprite",
@@ -1458,7 +1477,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/bounty-hunter-jackrabbit-sprite.webp"
+    "image_url": "/sprite-images/bounty-hunter-jackrabbit-sprite.webp",
+    "rarity": "Legendary"
   },
   {
     "name": "Trick or Treat Jackrabbit Sprite",
@@ -1469,7 +1489,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/trick-or-treat-jackrabbit-sprite.webp"
+    "image_url": "/sprite-images/trick-or-treat-jackrabbit-sprite.webp",
+    "rarity": "Legendary"
   },
   {
     "name": "Shadow Sprite",
@@ -1708,7 +1729,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/killswitch-sprite.webp"
+    "image_url": "/sprite-images/killswitch-sprite.webp",
+    "rarity": "Epic"
   },
   {
     "name": "Gold Killswitch Sprite",
@@ -1719,7 +1741,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/gold-killswitch-sprite.webp"
+    "image_url": "/sprite-images/gold-killswitch-sprite.webp",
+    "rarity": "Epic"
   },
   {
     "name": "Cheat Master Killswitch Sprite",
@@ -1730,7 +1753,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/cheat-master-killswitch-sprite.webp"
+    "image_url": "/sprite-images/cheat-master-killswitch-sprite.webp",
+    "rarity": "Epic"
   },
   {
     "name": "Loot Hacker Killswitch Sprite",
@@ -1741,7 +1765,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/loot-hacker-killswitch-sprite.webp"
+    "image_url": "/sprite-images/loot-hacker-killswitch-sprite.webp",
+    "rarity": "Epic"
   },
   {
     "name": "Bounty Hunter Killswitch Sprite",
@@ -1752,7 +1777,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/bounty-hunter-killswitch-sprite.webp"
+    "image_url": "/sprite-images/bounty-hunter-killswitch-sprite.webp",
+    "rarity": "Epic"
   },
   {
     "name": "Trick or Treat Killswitch Sprite",
@@ -1763,7 +1789,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/trick-or-treat-killswitch-sprite.webp"
+    "image_url": "/sprite-images/trick-or-treat-killswitch-sprite.webp",
+    "rarity": "Epic"
   },
   {
     "name": "Adventure Sprite",
@@ -1858,7 +1885,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/klombo-sprite.webp"
+    "image_url": "/sprite-images/klombo-sprite.webp",
+    "rarity": "Mythic"
   },
   {
     "name": "Gold Klombo Sprite",
@@ -1869,7 +1897,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/gold-klombo-sprite.webp"
+    "image_url": "/sprite-images/gold-klombo-sprite.webp",
+    "rarity": "Mythic"
   },
   {
     "name": "Cheat Master Klombo Sprite",
@@ -1880,7 +1909,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/cheat-master-klombo-sprite.webp"
+    "image_url": "/sprite-images/cheat-master-klombo-sprite.webp",
+    "rarity": "Mythic"
   },
   {
     "name": "Loot Hacker Klombo Sprite",
@@ -1891,7 +1921,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/loot-hacker-klombo-sprite.webp"
+    "image_url": "/sprite-images/loot-hacker-klombo-sprite.webp",
+    "rarity": "Mythic"
   },
   {
     "name": "Bounty Hunter Klombo Sprite",
@@ -1902,7 +1933,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/bounty-hunter-klombo-sprite.webp"
+    "image_url": "/sprite-images/bounty-hunter-klombo-sprite.webp",
+    "rarity": "Mythic"
   },
   {
     "name": "Trick or Treat Klombo Sprite",
@@ -1913,7 +1945,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/trick-or-treat-klombo-sprite.webp"
+    "image_url": "/sprite-images/trick-or-treat-klombo-sprite.webp",
+    "rarity": "Mythic"
   },
   {
     "name": "Quack Klombo Sprite",
@@ -1924,7 +1957,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/quack-klombo-sprite.webp"
+    "image_url": "/sprite-images/quack-klombo-sprite.webp",
+    "rarity": "Mythic"
   },
   {
     "name": "Jonesy Sprite",
@@ -2307,7 +2341,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/mega-man-sprite.webp"
+    "image_url": "/sprite-images/mega-man-sprite.webp",
+    "rarity": "Rare"
   },
   {
     "name": "Overshield Sprite",
@@ -3822,7 +3857,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/plundarrgh-sprite.webp"
+    "image_url": "/sprite-images/plundarrgh-sprite.webp",
+    "rarity": "Mythic"
   },
   {
     "name": "Fortune Plundarrgh Sprite",
@@ -3833,7 +3869,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/fortune-plundarrgh-sprite.webp"
+    "image_url": "/sprite-images/fortune-plundarrgh-sprite.webp",
+    "rarity": "Mythic"
   },
   {
     "name": "Cursed Plundarrgh Sprite",
@@ -3844,7 +3881,8 @@
     ],
     "added": "2026-12-08",
     "source": "squad spreadsheet",
-    "image_url": "/sprite-images/cursed-plundarrgh-sprite.webp"
+    "image_url": "/sprite-images/cursed-plundarrgh-sprite.webp",
+    "rarity": "Mythic"
   },
   {
     "name": "Gold Plundarrgh Sprite",
@@ -3854,7 +3892,8 @@
       "c7-mini"
     ],
     "added": "2026-12-08",
-    "source": "squad spreadsheet"
+    "source": "squad spreadsheet",
+    "rarity": "Mythic"
   },
   {
     "name": "Transponder Snail Sprite",
