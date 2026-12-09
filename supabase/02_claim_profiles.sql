@@ -1,6 +1,6 @@
 -- =====================================================================
 -- Squad claim system: first 4 logins each claim Jimmy / Ale / Dany / Erik
--- Paste into Supabase -> SQL Editor -> Run (all at once).
+-- Paste into Supabase -> SQL Editor -> Run (all at once). Safe to re-run.
 -- =====================================================================
 begin;
 
@@ -15,6 +15,7 @@ on conflict do nothing;
 alter table slots enable row level security;
 
 -- Logged-in users can see the spots (the app shows only unclaimed ones)
+drop policy if exists "logged-in users see slots" on slots;
 create policy "logged-in users see slots"
   on slots for select to authenticated using (true);
 
@@ -75,6 +76,7 @@ grant  execute on function public.claim_slot(text) to authenticated;
 
 -- 4. Tighten access: only the 4 members see squad data -----------------
 drop policy if exists "profiles readable by logged-in users" on profiles;
+drop policy if exists "members read profiles" on profiles;
 create policy "members read profiles"
   on profiles for select to authenticated
   using (is_member() or id = auth.uid());
@@ -88,14 +90,17 @@ revoke update on profiles from authenticated;
 grant  update (display_name, avatar_url) on profiles to authenticated;
 
 drop policy if exists "sprites readable by logged-in users" on sprites;
+drop policy if exists "members read sprites" on sprites;
 create policy "members read sprites"
   on sprites for select to authenticated using (is_member());
 
 drop policy if exists "ownership readable by logged-in users" on ownership;
+drop policy if exists "members read ownership" on ownership;
 create policy "members read ownership"
   on ownership for select to authenticated using (is_member());
 
 drop policy if exists "users register own sprites" on ownership;
+drop policy if exists "members register own sprites" on ownership;
 create policy "members register own sprites"
   on ownership for insert to authenticated
   with check (user_id = auth.uid() and is_member());
