@@ -53,7 +53,7 @@ entries.forEach((s, i) => {
   if (s.base_name && /\bsprite\b/i.test(s.base_name))
     errors.push(`${at}: base_name shouldn't include the word "Sprite"`);
   if (s.added != null && !/^\d{4}-\d{2}-\d{2}$/.test(s.added)) errors.push(`${at}: "added" must be YYYY-MM-DD`);
-  if (s.image_url != null && !/^https:\/\//.test(s.image_url)) errors.push(`${at}: image_url must be https`);
+  if (s.image_url != null && !/^(https:\/\/|\/sprite-images\/)/.test(s.image_url)) errors.push(`${at}: image_url must be https or /sprite-images/...`);
   const key = `${s.base_name}|${s.variant}`;
   if (seenKey.has(key)) errors.push(`${at}: duplicate base_name + variant (${s.base_name} / ${s.variant})`);
   seenKey.add(key);

@@ -38,6 +38,8 @@ type SquadState = {
   spritesByUser: Map<string, Set<number>>;
   pending: Set<number>;
   toggle: (spriteId: number) => Promise<void>;
+  /** Upload a picture for a sprite (stored in Supabase Storage) and save it. */
+  uploadImage: (spriteId: number, file: File) => Promise<boolean>;
   error: string | null;
   clearError: () => void;
 };
@@ -180,6 +182,13 @@ export function SquadProvider({ children }: { children: ReactNode }) {
           });
         },
       )
+      .on("postgres_changes", { event: "UPDATE", schema: "public", table: "sprites" }, (payload) => {
+        setState((prev) => {
+          if (prev.status !== "ready") return prev;
+          const s = payload.new as Sprite;
+          return { ...prev, sprites: prev.sprites.map((x) => (x.id === s.id ? { ...x, ...s } : x)) };
+        });
+      })
       .on("postgres_changes", { event: "INSERT", schema: "public", table: "sprites" }, (payload) => {
         setState((prev) => {
           if (prev.status !== "ready") return prev;
@@ -244,6 +253,41 @@ export function SquadProvider({ children }: { children: ReactNode }) {
     [state],
   );
 
+  const uploadImage = useCallback(async (spriteId: number, file: File): Promise<boolean> => {
+    if (!/^image\/(png|jpeg|webp|gif)$/.test(file.type)) {
+      setError("Pictures must be PNG, JPG, WEBP or GIF.");
+      return false;
+    }
+    if (file.size > 2 * 1024 * 1024) {
+      setError("That picture is over 2 MB. Try a smaller one.");
+      return false;
+    }
+    const sb = (supabaseRef.current ??= getSupabase());
+    const ext = file.type.split("/")[1].replace("jpeg", "jpg");
+    const path = `${spriteId}-${Date.now()}.${ext}`;
+
+    const { error: upErr } = await sb.storage
+      .from("sprite-images")
+      .upload(path, file, { contentType: file.type, cacheControl: "31536000" });
+    if (upErr) {
+      setError(`Couldn't upload the picture: ${upErr.message}`);
+      return false;
+    }
+    const url = sb.storage.from("sprite-images").getPublicUrl(path).data.publicUrl;
+
+    const { error: dbErr } = await sb.from("sprites").update({ image_url: url }).eq("id", spriteId);
+    if (dbErr) {
+      setError(`Uploaded, but couldn't save it on the sprite: ${dbErr.message}`);
+      return false;
+    }
+    setState((prev) =>
+      prev.status !== "ready"
+        ? prev
+        : { ...prev, sprites: prev.sprites.map((x) => (x.id === spriteId ? { ...x, image_url: url } : x)) },
+    );
+    return true;
+  }, []);
+
   const value = useMemo<SquadState | null>(() => {
     if (state.status !== "ready") return null;
     const slotByUser = new Map(state.slots.filter((s) => s.claimed_by).map((s) => [s.claimed_by!, s]));
@@ -285,10 +329,11 @@ export function SquadProvider({ children }: { children: ReactNode }) {
       spritesByUser,
       pending,
       toggle,
+      uploadImage,
       error,
       clearError: () => setError(null),
     };
-  }, [state, pending, toggle, error]);
+  }, [state, pending, toggle, uploadImage, error]);
 
   if (state.status === "loading") {
     return <FullScreenMessage title="Loading the squad…" />;
