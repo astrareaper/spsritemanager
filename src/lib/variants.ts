@@ -7,6 +7,8 @@ export const VARIANT_STYLES: Record<string, { chip: string; ring: string; glow: 
   Holofoil: { chip: "holo text-slate-900", ring: "ring-cyan-300/70", glow: "from-cyan-300/40" },
   Quack: { chip: "bg-yellow-300 text-yellow-950", ring: "ring-yellow-300/70", glow: "from-yellow-300/40" },
   Gem: { chip: "bg-emerald-400 text-emerald-950", ring: "ring-emerald-400/70", glow: "from-emerald-400/40" },
+  Cube: { chip: "bg-teal-400 text-teal-950", ring: "ring-teal-300/70", glow: "from-teal-400/40" },
+  Unvaulted: { chip: "bg-lime-400 text-lime-950", ring: "ring-lime-300/70", glow: "from-lime-400/40" },
   Infinite: { chip: "bg-fuchsia-500 text-white", ring: "ring-fuchsia-400/70", glow: "from-fuchsia-500/50" },
   "Out of Time": { chip: "bg-orange-500 text-orange-950", ring: "ring-orange-400/70", glow: "from-orange-500/40" },
 };

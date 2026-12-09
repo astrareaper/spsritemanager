@@ -1,0 +1,344 @@
+[
+  {
+    "name": "Water Sprite",
+    "base_name": "Water",
+    "variant": "Base",
+    "rarity": "Rare",
+    "season": "Chapter 7 Season 3",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Gold Water Sprite",
+    "base_name": "Water",
+    "variant": "Gold",
+    "rarity": "Rare",
+    "season": "Chapter 7 Season 3",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Gummy Water Sprite",
+    "base_name": "Water",
+    "variant": "Gummy",
+    "rarity": "Rare",
+    "season": "Chapter 7 Season 3",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Galaxy Water Sprite",
+    "base_name": "Water",
+    "variant": "Galaxy",
+    "rarity": "Rare",
+    "season": "Chapter 7 Season 3",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Holofoil Water Sprite",
+    "base_name": "Water",
+    "variant": "Holofoil",
+    "rarity": "Rare",
+    "season": "Chapter 7 Season 3",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Quack Water Sprite",
+    "base_name": "Water",
+    "variant": "Quack",
+    "rarity": "Rare",
+    "season": "Chapter 7 Season 3",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Gem Water Sprite",
+    "base_name": "Water",
+    "variant": "Gem",
+    "rarity": "Rare",
+    "season": "Chapter 7 Season 3",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Ghost Sprite",
+    "base_name": "Ghost",
+    "variant": "Base",
+    "rarity": "Epic",
+    "season": "Chapter 7 Season 3",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Gold Ghost Sprite",
+    "base_name": "Ghost",
+    "variant": "Gold",
+    "rarity": "Epic",
+    "season": "Chapter 7 Season 3",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Gummy Ghost Sprite",
+    "base_name": "Ghost",
+    "variant": "Gummy",
+    "rarity": "Epic",
+    "season": "Chapter 7 Season 3",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Galaxy Ghost Sprite",
+    "base_name": "Ghost",
+    "variant": "Galaxy",
+    "rarity": "Epic",
+    "season": "Chapter 7 Season 3",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Holofoil Ghost Sprite",
+    "base_name": "Ghost",
+    "variant": "Holofoil",
+    "rarity": "Epic",
+    "season": "Chapter 7 Season 3",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Peeky Peely Sprite",
+    "base_name": "Peeky Peely",
+    "variant": "Base",
+    "rarity": "Legendary",
+    "season": "Chapter 7 Season 3",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Gold Peeky Peely Sprite",
+    "base_name": "Peeky Peely",
+    "variant": "Gold",
+    "rarity": "Legendary",
+    "season": "Chapter 7 Season 3",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Gummy Peeky Peely Sprite",
+    "base_name": "Peeky Peely",
+    "variant": "Gummy",
+    "rarity": "Legendary",
+    "season": "Chapter 7 Season 3",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Galaxy Peeky Peely Sprite",
+    "base_name": "Peeky Peely",
+    "variant": "Galaxy",
+    "rarity": "Legendary",
+    "season": "Chapter 7 Season 3",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Holofoil Peeky Peely Sprite",
+    "base_name": "Peeky Peely",
+    "variant": "Holofoil",
+    "rarity": "Legendary",
+    "season": "Chapter 7 Season 3",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Nox",
+    "base_name": "Nox",
+    "variant": "Base",
+    "rarity": "Legendary",
+    "season": "Fortnite Infinite Season 1",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Nox (Out of Time)",
+    "base_name": "Nox",
+    "variant": "Out of Time",
+    "rarity": "Legendary",
+    "season": "Fortnite Infinite Season 1",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Infinite Nox",
+    "base_name": "Nox",
+    "variant": "Infinite",
+    "rarity": "Legendary",
+    "season": "Fortnite Infinite Season 1",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Specks",
+    "base_name": "Specks",
+    "variant": "Base",
+    "rarity": "Rare",
+    "season": "Fortnite Infinite Season 1",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Infinite Specks",
+    "base_name": "Specks",
+    "variant": "Infinite",
+    "rarity": "Rare",
+    "season": "Fortnite Infinite Season 1",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Stitchup",
+    "base_name": "Stitchup",
+    "variant": "Base",
+    "rarity": "Rare",
+    "season": "Fortnite Infinite Season 1",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Infinite Stitchup",
+    "base_name": "Stitchup",
+    "variant": "Infinite",
+    "rarity": "Rare",
+    "season": "Fortnite Infinite Season 1",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Fixem",
+    "base_name": "Fixem",
+    "variant": "Base",
+    "rarity": "Rare",
+    "season": "Fortnite Infinite Season 1",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Infinite Fixem",
+    "base_name": "Fixem",
+    "variant": "Infinite",
+    "rarity": "Rare",
+    "season": "Fortnite Infinite Season 1",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Burdie",
+    "base_name": "Burdie",
+    "variant": "Base",
+    "rarity": "Epic",
+    "season": "Fortnite Infinite Season 1",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Infinite Burdie",
+    "base_name": "Burdie",
+    "variant": "Infinite",
+    "rarity": "Epic",
+    "season": "Fortnite Infinite Season 1",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Maddival",
+    "base_name": "Maddival",
+    "variant": "Base",
+    "rarity": "Epic",
+    "season": "Fortnite Infinite Season 1",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Infinite Maddival",
+    "base_name": "Maddival",
+    "variant": "Infinite",
+    "rarity": "Epic",
+    "season": "Fortnite Infinite Season 1",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Durrry",
+    "base_name": "Durrry",
+    "variant": "Base",
+    "rarity": "Epic",
+    "season": "Fortnite Infinite Season 1",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Infinite Durrry",
+    "base_name": "Durrry",
+    "variant": "Infinite",
+    "rarity": "Epic",
+    "season": "Fortnite Infinite Season 1",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Cammo",
+    "base_name": "Cammo",
+    "variant": "Base",
+    "rarity": "Legendary",
+    "season": "Fortnite Infinite Season 1",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Infinite Cammo",
+    "base_name": "Cammo",
+    "variant": "Infinite",
+    "rarity": "Legendary",
+    "season": "Fortnite Infinite Season 1",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Dirk",
+    "base_name": "Dirk",
+    "variant": "Base",
+    "rarity": "Legendary",
+    "season": "Fortnite Infinite Season 1",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Infinite Dirk",
+    "base_name": "Dirk",
+    "variant": "Infinite",
+    "rarity": "Legendary",
+    "season": "Fortnite Infinite Season 1",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Fin",
+    "base_name": "Fin",
+    "variant": "Base",
+    "rarity": "Mythic",
+    "season": "Fortnite Infinite Season 1",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  },
+  {
+    "name": "Infinite Fin",
+    "base_name": "Fin",
+    "variant": "Infinite",
+    "rarity": "Mythic",
+    "season": "Fortnite Infinite Season 1",
+    "added": "2026-12-08",
+    "source": "original spreadsheet"
+  }
+]
